@@ -1,0 +1,64 @@
+no	karar	oncelik	rq	not	yil	baslik	yayin	kimlik
+17	dahil	C	1	dolaylı ilgili	2020	A Machine Learning Approach for Handover in LTE Networks with Signal Obstructions	Journal of Communication and Information Systems	10.14209/jcis.2020.28
+20	dahil	C	1	dolaylı ilgili	2024	Gibbs Haversine Reinforcement Learning Based Handover For 5g Enabled Seamless Mobility in Wireless Network	International Journal of Recent Technology and Engineering (IJRTE)	10.35940/ijrte.f8018.12060324
+24	dahil	C	1	dolaylı ilgili	2026	SDN-Assisted Deep Q-Learning Framework for Adaptive Mobility and Handover Optimization in Hybrid 5G Networks	Telecom	10.3390/telecom7030049
+26	dahil	B	4	açık kaynak 5G platformlarında zamanlama sadakati (radyo/duvar oranı sorunumuzla ilgili)	2026	AtlasRAN: Timing-Aware Evaluation of Open-source 5G Platforms for Integrated Wireless Testbeds	arXiv (Cornell University)	arXiv:2603.14661
+39	dahil	C	4	O-RAN/açık kaynak platform	2023	Open RAN xApps Design and Evaluation: Lessons Learnt and Identified Challenges	IEEE Journal on Selected Areas in Communications	10.1109/jsac.2023.3336190
+48	elendi			D1: konu dışı (özetten)	2025	Design and Evaluation of Deep Reinforcement Learning for Energy Saving in Open RAN	None	10.1109/ccnc54725.2025.10976108
+50	dahil	C	1	dolaylı ilgili	2025	Mobility and Handover Management in 5G/6G Networks: Challenges, Innovations, and Sustainable Solutions	Technologies	10.3390/technologies13080352
+51	dahil	C	1	dolaylı ilgili	2021	Deep Reinforcement Learning based Handover Management for Millimeter Wave Communication	International Journal of Advanced Computer Science and Applications	10.14569/ijacsa.2021.0120298
+58	dahil	C	1	dolaylı ilgili	2015	Handover in LTE Networks with Proactive Multiple Preparation Approach and Adaptive Parameters Using Fuzzy Logic Control	KSII Transactions on Internet and Information Systems	10.3837/tiis.2015.07.004
+63	dahil	C	1	dolaylı ilgili	2025	Handover Optimization Scheme for 5G Heterogeneous Network	International Journal of Advanced engineering Management and Science	10.22161/ijaems.112.5
+65	elendi			D1: konu dışı (özetten)	2026	Optimizing Handover Performance in 5G Networks Using Dual Connectivity	Wireless Personal Communications	10.1007/s11277-026-11944-2
+67	elendi			özet yok, ön baskı, düşük ilgi	2026	A Hybrid Machine Learning Approach for Predictive Handover Management in 5G mmWave Networks Using the ACPT-LB Framework	Research Square	10.21203/rs.3.rs-10721249/v1
+69	dahil	C	1	dolaylı ilgili	2013	Cell identity allocation and optimisation of handover parameters in self-organised LTE femtocell networks	University of Bedfordshire Repository (University of Bedfordshire)	S2:W587958228
+101	dahil	C	1	dolaylı ilgili	2022	Mobility Support for Millimeter Wave Communications: Opportunities and Challenges	IEEE Communications Surveys & Tutorials	10.1109/comst.2022.3176802
+158	dahil	C	4	O-RAN/açık kaynak platform	2024	Performance Evaluation of an Open Source Implementation of a 5G Standalone Platform	IEEE Access	10.1109/access.2024.3367120
+161	dahil	C	1	dolaylı ilgili	2020	A Multi-criteria based handover algorithm for vehicle-to-infrastructure communications	Computer Networks	10.1016/j.comnet.2020.107652
+180	dahil	C	2	44 ile aynı algoritmanın konferans sürümü	2011	Enhanced weighted performance based handover optimization in LTE	Ghent University Academic Bibliography (Ghent University)	S2:W2105631768
+185	dahil	C	1	dolaylı ilgili	2019	A Novel Heuristic for Handover Priority in Mobile Heterogeneous Networks	IEEE Access	10.1109/access.2019.2963069
+193	dahil	C	1	dolaylı ilgili	2024	Handover algorithm based on Bayesian-optimized LSTM and multi-attribute decision making for heterogeneous networks	Ad Hoc Networks	10.1016/j.adhoc.2024.103454
+209	dahil	C	1	dolaylı ilgili	2014	SON Coordination for parameter conflict resolution: A reinforcement learning framework	IEEE Wireless Communications and Networking Conference Workshops (WCNCW)	10.1109/wcncw.2014.6934885
+211	dahil	C	3	HOM/TTT etkisi, ölçüm	2023	Investigating the Effect of Handover on Latency in Early 5G NR Deployments for C-V2X Network Planning	IEEE Access	10.1109/access.2023.3334162
+216	dahil	C	1	dolaylı ilgili	2023	On the Modelling and Performance Analysis of Lower Layer Mobility in 5G-Advanced	IEEE Wireless Communications and Networking Conference	10.1109/wcnc55385.2023.10118691
+224	dahil	C	1	dolaylı ilgili	2022	Handover Management in 5G Vehicular Networks	Future Internet	10.3390/fi14030087
+227	elendi			X3: nicel değerlendirme yok/belirsiz	2018	Handover forecasting in 5G using machine learning	International Journal of Engineering & Technology	10.14419/ijet.v7i2.31.13401
+228	dahil	C	1	dolaylı ilgili	2020	Efficient Handover Approach in 5G Mobile Networks	International Journal on Advanced Science Engineering and Information Technology	10.18517/ijaseit.10.4.11988
+229	dahil	C	1	dolaylı ilgili	2021	Fast Handover Algorithm Based on Location and Weight in 5G-R Wireless Communications for High-Speed Railways	Sensors	10.3390/s21093100
+236	dahil	C	1	dolaylı ilgili	2024	Privacy-Preserving Handover Optimization Using Federated Learning and LSTM Networks	Sensors	10.3390/s24206685
+238	dahil	C	1	dolaylı ilgili	2022	Conflict Resolution Strategy in Handover Management for 4G and 5G Networks	Computers, materials & continua/Computers, materials & continua (Print)	10.32604/cmc.2022.024713
+253	dahil	C	5	bandit / politika yeniden kullanımı (HO dışı, yöntem)	2022	Learning Optimal Antenna Tilt Control Policies: A Contextual Linear Bandit Approach	None	10.1109/infocom48880.2022.9796783
+258	dahil	C	1	dolaylı ilgili	2024	Early-Scheduled Handover Preparation in 5G NR Millimeter-Wave Systems	IEEE Open Journal of the Communications Society	10.1109/ojcoms.2024.3488594
+294	dahil	C	1	dolaylı ilgili	2023	Brief Survey: Machine Learning in Handover Cellular Network	None	10.3390/engproc2023047002
+295	elendi			D1: konu dışı (özetten)	2025	An Artificial Intelligence-based Handover Triggering and Management Mechanism for 5G Ultra-dense Networks to Improve Handover Authentication	Journal of Telecommunications and Information Technology	10.26636/jtit.2025.2.2006
+302	dahil	C	1	dolaylı ilgili	2025	Intelligent Handover Decision-Making for Vehicle-to-Everything (V2X) 5G Networks	Telecom	10.3390/telecom6030047
+310	dahil	C	1	dolaylı ilgili	2022	Handover Optimization Algorithm Based on T2RFS-FNN	Computational Intelligence and Neuroscience	10.1155/2022/6293192
+313	dahil	C	1	dolaylı ilgili	2014	Low complexity SON coordination using reinforcement learning	Globecom	10.1109/glocom.2014.7037501
+333	dahil	C	1;3	CIO / trafik yönlendirme / yük dengeleme RL	2021	Deep Reinforcement Learning for RAN Optimization and Control	IEEE Wireless Communications and Networking Conference	10.1109/wcnc49053.2021.9417275
+335	dahil	C	1	dolaylı ilgili	2018	Handover control parameters optimisation in LTE networks	White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)	S2:W2946169878
+347	dahil	C	1	dolaylı ilgili	2022	User-Level Handover Decision Making Based on Machine Learning Approaches	Journal of Communication and Information Systems	10.14209/jcis.2022.11
+349	dahil	C	1;3	CIO / trafik yönlendirme / yük dengeleme RL	2025	Graph Reinforcement Learning for QoS-Aware Load Balancing in Open Radio Access Networks	IEEE International Conference on Communications workshops	10.1109/iccworkshops67674.2025.11162460
+360	dahil	C	1;3	CIO / trafik yönlendirme / yük dengeleme RL	2024	Cascade Reinforcement Learning with State Space Factorization for O-RAN-based Traffic Steering	IEEE International Conference on Sensing, Communication, and Networking (SECON)	10.1109/secon64284.2024.10934854
+369	dahil	C	1	dolaylı ilgili	2025	Machine Learning Based on Handover Decision in 5G/6G Cellular Networks: Survey	IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)	10.1109/snpd65828.2025.11252998
+375	dahil	C	5	bandit / politika yeniden kullanımı (HO dışı, yöntem)	2023	Policy Reuse for Communication Load Balancing in Unseen Traffic Scenarios	arXiv (Cornell University)	arXiv:2303.16685
+379	dahil	C	1	dolaylı ilgili	2026	Adaptive Cell Pride Traffic Load Balancing for Reliable 5G Mmwave Handovers	International Journal of Wireless and Microwave Technologies	10.5815/ijwmt.2026.03.04
+403	dahil	C	1	dolaylı ilgili	2022	Multi-Agent Deep Reinforcement Learning Assisted Pre-connect Handover Management	None	10.22215/etd/2022-15213
+404	dahil	C	1	dolaylı ilgili	2026	Handover reduction in 5G mobile networks using ensemble learning method	Scientific Reports	10.1038/s41598-026-73269-1
+405	dahil	C	1	dolaylı ilgili	2026	A Performance-Based Hybrid RT–HT Model-Switching Mechanism in 5G Handover Optimization	Journal of Science Research and Reviews	10.70882/josrar.2026.v3i5.282
+411	dahil	C	1	dolaylı ilgili	2024	AI-Driven Mobility Management in 5G-Advanced Networks	Tampere University Institutional Repository (Tampere University)	S2:W7132864530
+413	dahil	C	1;3	CIO / trafik yönlendirme / yük dengeleme RL	2026	Graph Embedding Multi-Agent Reinforcement Learning for Traffic Load Balancing in ORAN	IEEE International Mediterranean Conference on Communications and Networking (MeditCom)	10.1109/meditcom67211.2026.11641074
+416	dahil	C	1	dolaylı ilgili	2026	Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning	arXiv (Cornell University)	arXiv:2601.04083
+420	elendi			X3: nicel değerlendirme yok/belirsiz	2026	Smart Handover Management in 5G SON: An AI-Based Framework Tailored for Malaysian SMEs	Studies in computational intelligence	10.1007/978-3-032-16711-8_13
+443	dahil	C	1	dolaylı ilgili	2022	On the Modeling and Analysis of Fast Conditional Handover for 5G-Advanced	arXiv (Cornell University)	arXiv:2204.06909
+444	dahil	C	1	dolaylı ilgili	2015	Analysis of handover decision making in downlink Long Term Evolution networks	None	10.51415/10321/1187
+446	dahil	C	3	HOM/TTT etkisi, ölçüm	2011	Handover and cell reselection study in LTE: simulation of critical scenarios with a Ray Tracing tool	UPCommons institutional repository (Universitat Politècnica de Catalunya)	S2:W7112233986
+456	dahil	C	4	O-RAN/açık kaynak platform	2026	A Modular O-RAN Testbed Based on SRS Open Source O-CU/O-DU and Massive Beams Modular O-RU	International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)	10.1109/dcoss-iot69657.2026.00199
+457	elendi			D1: konu dışı (özetten)	2026	Enhancing traffic steering in 5G open radio access network using machine learning	NRCT Data Center	10.14457/tu.the.2025.909
+488	dahil	C	3	ani SINR çöküşü vs yavaş RSRP tetikleme (TTT ile ilgili)	2025	Jamming-Resilient Handover Triggering for Programmable 6G Radio Access Networks using Reinforcement Learning	None	10.1109/nfv-sdn66355.2025.11349416
+490	dahil	C	1	dolaylı ilgili	2026	Cognitive RIC-SON: A Reinforcement-Learning xApp/rApp Framework for Multi-Vendor 5G Standalone and Open RAN Networks in Saudi Arabia	International Journal of Instruction, Technology & Social Sciences.	10.47577/ijitss.v5i.173
+493	dahil	C	1	dolaylı ilgili	2026	Protocol-faithful hybrid traffic steering in open RAN via adaptive reinforcement learning	Computer Networks	10.1016/j.comnet.2026.112642
+499	dahil	C	1	dolaylı ilgili	2026	Deep Reinforcement Learning for 6G AI-RAN: A Comprehensive Survey	arXiv (Cornell University)	arXiv:2608.14877
+518	dahil	C	1	dolaylı ilgili	2026	Pilot drive-test LTE handover dataset for radio measurement analysis in urban Bangladesh	Data in Brief	10.1016/j.dib.2026.113220
+524	elendi			X3: nicel değerlendirme yok/belirsiz	2026	Bayesian-Optimized TCNN–LSTM for Adaptive Handover Prediction in 5G Radio Access Networks	Figshare	10.6084/m9.figshare.31935918
+529	dahil	C	1	dolaylı ilgili	2025	Beyond RSRP: A Sensing-Assisted Handover Framework in V2I Networks	International Conference on Communications	10.1109/icc52391.2025.11161930
+531	dahil	C	1	dolaylı ilgili	2026	DDPG-Based Intelligent Handover For STAR-RIS-Assisted 6G Networks	arXiv (Cornell University)	arXiv:2609.33468

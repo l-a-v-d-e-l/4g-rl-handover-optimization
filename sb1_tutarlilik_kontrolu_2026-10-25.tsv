@@ -1,0 +1,31 @@
+sira	no	yil	baslik	ilk_karar	kontrol_sonucu	yeni_karar	not
+1	2307	2025	6GWS-250097: A Sensing-Mode Handoff Mechanism for High-Resolution and Accurate Sensing in 6G Networks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+2	2168	2024	Holistic learning and optimization scheme for wireless networks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+3	1690	2011	Towards Self-Organizing Mobility Robustness Optimization in Inter-RAT Scenario	elendi: D1 değil: konu dışı ya da genel yöntem	gerekce_hatasi	ilgili-kapsam-disi	Inter-RAT MRO (SON): X1 (farklı RAT'lar arası) olmalıydı; sonuç değişmiyor (dışarıda)
+4	1591	2023	ScalO-RAN: Energy-aware Network Intelligence Scaling in Open RAN	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	RIC hesaplama kaynağı ölçekleme; HO ya da RL ile RAN kontrolü değil
+5	2420	2026	A cluster-based resource allocation system for mobility load balancing in self-organizing networks	elendi: D1 değil: konu dışı ya da genel yöntem	olasi_kacirma	özet gerekli	Mobilite yük dengeleme (SON); CIO tabanlı MLB çekirdekte var (alsuhli, asghari); özet yok
+6	1252	2011	An Empirical Evaluation of Thompson Sampling	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+7	2247	2026	WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization	elendi: D1 değil: konu dışı ya da genel yöntem	kacirma	dahil (C, RQ1)	Çevrimdışı RL (decision transformer) ile hareketlilik altında CoMP sunan hücre kümesi seçimi; A-16 ile aynı türde (HO kararına yakın)
+8	2121	2014	A spatial optimization based adaptive coverage model for green self-organizing networks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+9	1439	2023	Performance of Cellular Networks on the Wheels	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+10	1411	2020	Learning Automata-Based Multiagent Reinforcement Learning for Optimization of Cooperative Tasks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+11	1180	2026	SMARTWIN: Smart Reinforcement Learning Based Digital Twin for Resource Optimization in O-RAN	elendi: D1 değil: konu dışı ya da genel yöntem	kacirma	dahil (C, RQ4/RQ5)	O-RAN'da RL tabanlı dijital ikiz, deney ortamı vurgusu (özet); RQ4 genişletmesi kapsamında
+12	2036	2025	Online Conformal Anomaly Detection with Prediction-Powered Data Acquisition	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+13	2415	2026	Regional Strategy Composition: A Hierarchical-Action Reinforcement Learning Framework for Dynamic Smart-Meter Association over 5G NR mMTC Networks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+14	2201	2026	Security Implications of 5G Communication in Industrial Systems	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+15	1265	2018	A Survey on 5G Networks for the Internet of Things: Communication Technologies and Challenges	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+16	2094	2021	Robustness Evolution: Building robust critical networks with the 5G System	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+17	1281	2020	A Survey on 5G Usage Scenarios and Traffic Models	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+18	2547	2026	E2-Conditioned Finite-Horizon Effective Capacity for Public-Safety MCX over Shared O-RAN	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+19	1148	2025	Cross-Link Interference Mitigation and Handover Enhancements in NCR-Assisted ISAC Networks	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	HO stratejileri (RSRP/SINR) ve RLF analizi var ama öğrenme/MRO yok (D2); gerekçe D1 yerine D2 olmalıydı
+20	1221	2010	Fuzzy Logic with Engineering Applications	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+21	1319	2020	Open, Programmable, and Virtualized 5G Networks: State-of-the-Art and the Road Ahead	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+22	1075	2024	Capacity and Power Consumption of Multi-Layer 6G Networks Using the Upper Mid-Band	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+23	1796	2023	Conditional Handover Modelling for Increased Contention Free Resource Use in 5G-Advanced	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	CHO modelleme; öğrenme/MRO yok (D2)
+24	2291	2020	Radio Resource Control (RRC); Protocol Speciﬁcation; Release 16, Version 16.1.0	elendi: D1 değil: konu dışı ya da genel yöntem	gerekce_hatasi	arka-plan	3GPP TS 36.331: arka-plan olmalıydı; listede zaten 3GPP arka-plan kaydı var (L01)
+25	2507	2026	AI-Driven Fuzzing for Vulnerability Assessment of 5G Traffic Steering Algorithms	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+26	1660	2021	A Deep-Learning-based Link Adaptation Design for eMBB/URLLC Multiplexing in 5G NR	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+27	2567	2025	xApp-based Resource Allocation for Network Slices in End-to-End 5G System	elendi: D1 değil: konu dışı ya da genel yöntem	olasi_kacirma	özet gerekli	xApp ile dilim kaynak ayırma, uçtan uca 5G sistemi (muhtemelen testbed; RQ4 genişletmesi); özet yok
+28	1123	2023	Improving the Efficiency of MIMO Simulations in ns-3	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	
+29	1019	2022	Team Learning-Based Resource Allocation for Open Radio Access Network (O-RAN)	elendi: D1 değil: konu dışı ya da genel yöntem	kacirma	dahil (C, RQ4)	Near-RT RIC'te xApp çatışması, takım öğrenmesi vs bağımsız DQN; protokolün RQ4 genişletmesi (RIC, HO dışı kontrol) kapsamında
+30	1990	2025	Silent Signals, Loud Threats: Using dApps for Radio Signal Intelligence-based Intrusion Detection in 5G O-RAN	elendi: D1 değil: konu dışı ya da genel yöntem	dogru	elendi	

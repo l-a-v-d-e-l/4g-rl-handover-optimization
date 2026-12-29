@@ -1,0 +1,96 @@
+id	bibkey	durum	surum	sayfa	kaynak_baglanti	not
+H182	lin2016data	indirildi	yayimlanmis	11	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H549	munir2026kpi	indirildi	yayimlanmis	8	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H60	tiwana2014self	indirildi	yayimlanmis	11	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H626	alraih2025ml	indirildi	yayimlanmis	17	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H828	diasakos2026deep	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H262	liao2022knowledge	indirildi	on_baski	7	https://arxiv.org/pdf/2203.03227	arXiv v1; başlık eşleşiyor
+H367	mehrabi2023neighbor	indirildi	yayimlanmis	8	https://ojs.aaai.org/index.php/AAAI/article/download/26684/26456	AAAI-23 bildirisi; başlık eşleşiyor
+H42	nguyen2021machine	indirildi	yayimlanmis	15	https://ieeexplore.ieee.org/ielx7/6287639/9312710/09440390.pdf	IEEE Access; PDF içindeki DOI 10.1109/ACCESS.2021.3083554, kimlikle aynı
+H968	liu2021reinforcement	indirildi	on_baski	17	https://arxiv.org/pdf/2006.05010	arXiv sürümü; kayıttaki kimlik dergi sürümü (10.1007/s00521-021-06673-5). Kanıt konumları dergi sürümünden farklı olabilir
+H1147		indirildi	on_baski	8	https://arxiv.org/pdf/2507.07581	arXiv v1; Kalntis ve ark. (kalntis çalışmalarıyla sürüm ilişkisi Görev F'de kontrol edilecek)
+H1735	liu2021autonomous	indirildi	yayimlanmis	11	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1381	xu2019load	indirildi	on_baski	14	https://arxiv.org/pdf/1906.00767	arXiv v3
+H1639	umarbinfarooq2022data	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1653	shodamola2020machine	indirildi	on_baski	6	https://arxiv.org/pdf/2005.01474	arXiv v1
+H1712		indirildi	on_baski	6	https://arxiv.org/pdf/2008.08200	arXiv v1
+H273	ortiz2023application	indirildi	yayimlanmis	7	https://upcommons.upc.edu/bitstreams/200199ff-c29a-485f-b349-fa11f7f14661/download	Depo kopyası, '© 2023 IEEE' notlu; yazar son sürümü mü yayımlanmış sürüm mü kesin değil
+H546	eskandarpour2025deep	indirildi	on_baski	30	https://arxiv.org/pdf/2510.24869	arXiv ön baskısı (30 sayfa)
+H846		indirildi	on_baski	12	https://arxiv.org/pdf/2504.13424	arXiv v1; başlık farklı ('Decentralized Handover Parameter Optimization with MARL for Load Balancing in 5G Networks'); kayıttaki kimlik GLOBECOM 2025 sürümü
+H1099	kwong2024autonomous	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H166		indirildi	yayimlanmis	19	https://ieeexplore.ieee.org/ielx7/6287639/9668973/09924163.pdf	IEEE Access; PDF içindeki DOI 10.1109/ACCESS.2022.3215684, kimlikle aynı
+H418	shi2026self	indirildi	on_baski	30	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor; SSRN ön baskısı
+H965	saad2024artificial	indirildi	yayimlanmis	24	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1093	iturriarivera2021qos	indirildi	on_baski	7	https://arxiv.org/pdf/2107.04207	arXiv v1
+H24	junejo2026sdn	indirildi	yayimlanmis	21	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H827	khan2026reinforcement	indirildi	yayimlanmis	51	https://link.springer.com/content/pdf/10.1007/s10791-026-10578-z.pdf	Discover Computing (2026) 29:667, açık erişim
+H308		indirildi	on_baski	11	https://arxiv.org/pdf/1811.10902	arXiv v2
+H698	moses2022integrated	indirildi	yayimlanmis	22	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1101	joseph2020big	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H21		indirilemedi				DOI'siz tez; OpenAlex kaydı yok, denenmedi
+H1154	huang2025multi	indirildi	yayimlanmis	5	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2098	adel2018optimization	indirildi	yayimlanmis	4	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H548	jhansi2025adaptive	indirildi	yayimlanmis	6	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H584		indirildi	yayimlanmis	6	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H711		indirildi	yayimlanmis	6	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H797	istiaque2025reducing	indirildi	yayimlanmis	6	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H920		indirildi	yayimlanmis	4	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H969		indirildi	yayimlanmis	17	Umut (okul hesabı)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1035	wu2015dynamic	indirildi	yayimlanmis	5	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1043		indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1052	marialtozano2021service	indirildi	yayimlanmis	15	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1061	hegazy2016optimization	indirildi	yayimlanmis	15	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1063	klein2013fuzzy	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1072	sun2025proactive	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1094	qin2013aq	indirildi	yayimlanmis	5	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1107	sundararaju2024advanced	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1428	munoz2013fuzzy	indirildi	yayimlanmis	12	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1600	chuai2019collaborative	indirildi	yayimlanmis	9	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1622	kumari2019data	indirildi	yayimlanmis	9	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1625		indirildi	yayimlanmis	5	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1626		indirildi	yayimlanmis	4	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1709	xu2019deep	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1940	parameswaran2022cognitive	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2096	elmahdy2021novel	indirildi	yayimlanmis	5	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2104	abouamasha2025load	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2110	hidalgoluque2025digital	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2111		indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2411	saha2025machine	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H289	yang2022graphho	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H348	buhurcu2024reinforcement	indirildi	yayimlanmis	9	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H538	alsuhli2021deep	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H573	huang2022self	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H574		indirildi	yayimlanmis	5	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H579	mohajer2020mobility	indirildi	yayimlanmis	12	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H597	chang2023decentralized	indirildi	yayimlanmis	12	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H639	alsuhli2021optimized	indirildi	yayimlanmis	7	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H684	aboelwafa2022self	indirildi	yayimlanmis	7	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H751	kim2023mobility	indirildi	yayimlanmis	3	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H753	shahid2026mobility	indirildi	yayimlanmis	13	Umut (okul hesabı; yeniden indirildi)	2026-11-15 yeniden kontrol: md5 H751'den farklı, TVT 2026 başlığı eşleşiyor
+H774	elgharably2025hierarchical	indirildi	yayimlanmis	7	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H881	narmeen2025deep	indirildi	yayimlanmis	7	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H917	liu2021intelligent	indirildi	yayimlanmis	13	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H944	mwanje2016cognitive	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H947	goyal2019handover	indirildi	yayimlanmis	10	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H949	munoz2015load	indirildi	yayimlanmis	14	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP011		indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP017	wang2022intelligent	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP022	huang2025proactive	indirildi	yayimlanmis	7	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP031	zhou2025adaptive	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP081		indirildi	yayimlanmis	4	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP100	tiwana2010statistical	indirildi	yayimlanmis	6	Umut (okul hesabı ya da yayıncı sayfası)	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2410	allias2026enhancing	indirildi	yayimlanmis	11	Umut	2026-11-15 kontrol: PDF, metin katmanı yok (taranmış görüntü); okuma sayfa görüntülerinden
+H52	riaz2025handover	indirildi	yayimlanmis	27	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor (JNSM 2025)
+H236	chien2024privacy	indirildi	yayimlanmis	18	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor (Sensors 2024)
+H1184		indirildi	yayimlanmis	5	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H413	yuan2026graph	indirildi	yayimlanmis	6	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1109	majid2021efficient	indirildi	yayimlanmis	19	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1300	zhao2019deep	indirildi	yayimlanmis	12	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H1784	lai2023intelligent	indirildi	yayimlanmis	6	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H2052		indirildi	on_baski	8	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H349		indirildi	yayimlanmis	6	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+H696		indirildi	yayimlanmis	13	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+R34		indirildi	yayimlanmis	4	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP053	abdelmoaty2026enabling	indirildi	yayimlanmis	14	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
+XP066	huang2022joint	indirildi	yayimlanmis	6	Umut	2026-11-15 kontrol: PDF, başlık otomatik eşleşmedi (elle bakıldı)
+XP082	zhinuk2026mobility	indirildi	yayimlanmis	7	Umut	2026-11-15 kontrol: PDF, başlık eşleşiyor
