@@ -1,0 +1,9 @@
+# Python side of the testbed (srsRAN_4G / Open5GS are built separately, see docs/kurulum_rehberi.md)
+gymnasium>=0.29
+stable-baselines3[extra]>=2.2
+numpy
+pyzmq
+pandas
+matplotlib
+seaborn
+tensorboard

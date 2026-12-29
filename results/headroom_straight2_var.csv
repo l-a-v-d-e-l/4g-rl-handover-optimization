@@ -1,0 +1,6 @@
+scenario,policy,return_mean,return_ci95
+straight2_var,best fixed,63.377380819144044,3.421766102074132
+straight2_var,speed-adaptive bound,63.377380819144044,3.421766102074132
+straight2_var,"3gpp(A3=3,TTT=320)",62.9052570445218,3.464772961430402
+straight2_var,3gpp-speed-scaled-TTT,62.51997630280413,3.510678858124865
+straight2_var,headroom,0.0,0.0
