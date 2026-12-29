@@ -1,0 +1,168 @@
+diff --git a/lib/src/srslog/sinks/file_sink.h b/lib/src/srslog/sinks/file_sink.h
+index a5377bec4..6832aa1d5 100644
+--- a/lib/src/srslog/sinks/file_sink.h
++++ b/lib/src/srslog/sinks/file_sink.h
+@@ -63,11 +63,13 @@ public:
+       return err_str;
+     }
+ 
++    // Flush *after* writing so the newest line reaches the file immediately
++    // (RL testbed: the broker tails these logs for handover events).
++    auto err_str = handler.write(buffer);
+     if (force_flush) {
+       flush();
+     }
+-
+-    return handler.write(buffer);
++    return err_str;
+   }
+ 
+   detail::error_string flush() override { return handler.flush(); }
+diff --git a/srsenb/hdr/stack/rrc/rrc.h b/srsenb/hdr/stack/rrc/rrc.h
+index 69182e134..b2427a147 100644
+--- a/srsenb/hdr/stack/rrc/rrc.h
++++ b/srsenb/hdr/stack/rrc/rrc.h
+@@ -24,6 +24,8 @@
+ 
+ #include "rrc_bearer_cfg.h"
+ #include "rrc_cell_cfg.h"
++#include <thread>
++#include <atomic>
+ #include "rrc_metrics.h"
+ #include "srsenb/hdr/common/common_enb.h"
+ #include "srsenb/hdr/common/rnti_pool.h"
+@@ -235,6 +237,12 @@ private:
+   asn1::rrc::sib_type7_s sib7;
+ 
+   void rem_user_thread(uint16_t rnti);
++  
++  // Custom UDP Listener for O-RAN RIC Handover Tuning
++  std::thread       udp_listener_thread;
++  std::atomic<bool> udp_running;
++  void              udp_listener_loop();
++
+ };
+ 
+ } // namespace srsenb
+diff --git a/srsenb/src/main.cc b/srsenb/src/main.cc
+index 4f405c2d9..7727a2cb6 100644
+--- a/srsenb/src/main.cc
++++ b/srsenb/src/main.cc
+@@ -634,7 +634,7 @@ int main(int argc, char* argv[])
+   srslog::set_default_sink(
+       (args.log.filename == "stdout")
+           ? srslog::fetch_stdout_sink()
+-          : srslog::fetch_file_sink(args.log.filename, fixup_log_file_maxsize(args.log.file_max_size)));
++          : srslog::fetch_file_sink(args.log.filename, fixup_log_file_maxsize(args.log.file_max_size), true));
+ 
+   // Alarms log channel creation.
+   srslog::sink&        alarm_sink     = srslog::fetch_file_sink(args.general.alarms_filename, 0, true);
+diff --git a/srsenb/src/stack/rrc/rrc.cc b/srsenb/src/stack/rrc/rrc.cc
+index 0f9622375..5dabd28ac 100644
+--- a/srsenb/src/stack/rrc/rrc.cc
++++ b/srsenb/src/stack/rrc/rrc.cc
+@@ -32,6 +32,10 @@
+ #include "srsran/common/enb_events.h"
+ #include "srsran/common/standard_streams.h"
+ #include "srsran/common/string_helpers.h"
++#include <sys/socket.h>
++#include <netinet/in.h>
++#include <arpa/inet.h>
++#include <unistd.h>
+ #include "srsran/interfaces/enb_mac_interfaces.h"
+ #include "srsran/interfaces/enb_pdcp_interfaces.h"
+ #include "srsran/interfaces/enb_rlc_interfaces.h"
+@@ -123,6 +127,10 @@ int32_t rrc::init(const rrc_cfg_t&       cfg_,
+                                           cfg.cmas_present));
+   running = true;
+ 
++  udp_running = true;
++  udp_listener_thread = std::thread(&rrc::udp_listener_loop, this);
++
++
+   if (logger.debug.enabled()) {
+     asn1::json_writer js{};
+     cfg.srb1_cfg.rlc_cfg.to_json(js);
+@@ -138,6 +146,10 @@ void rrc::stop()
+ {
+   if (running) {
+     running   = false;
++    udp_running = false;
++    if (udp_listener_thread.joinable()) {
++        udp_listener_thread.join();
++    }
+     rrc_pdu p = {0, LCID_EXIT, false, nullptr};
+     rx_pdu_queue.push_blocking(std::move(p));
+   }
+@@ -1217,4 +1229,71 @@ void rrc::log_rxtx_pdu_impl(direction_t             dir,
+   logger.info(pdu.data(), pdu.size(), "%s", srsran::to_c_str(membuf));
+ }
+ 
++void rrc::udp_listener_loop() {
++  int sockfd;
++  struct sockaddr_in servaddr;
++  if ((sockfd = ::socket(AF_INET, SOCK_DGRAM, 0)) < 0) {
++    logger.error("UDP socket creation failed");
++    return;
++  }
++  
++  memset(&servaddr, 0, sizeof(servaddr));
++  servaddr.sin_family    = AF_INET;
++  servaddr.sin_addr.s_addr = INADDR_ANY;
++  int dynamic_port = 5555 + (cfg.enb_id & 0x0F);
++  servaddr.sin_port = htons(dynamic_port); // O-RAN RIC interface, dynamically assigned
++  
++  if (::bind(sockfd, (const struct sockaddr *)&servaddr, sizeof(servaddr)) < 0) {
++    logger.error("UDP bind failed on port %d", dynamic_port);
++    close(sockfd);
++    return;
++  }
++  
++  logger.info("UDP bind SUCCESS on port %d for RL-AGENT dynamic configuration.", dynamic_port);
++  
++  char buffer[1024];
++  while (udp_running) {
++    struct timeval tv;
++    tv.tv_sec = 1;
++    tv.tv_usec = 0;
++    setsockopt(sockfd, SOL_SOCKET, SO_RCVTIMEO, (const char*)&tv, sizeof tv);
++    
++    int n = recv(sockfd, (char *)buffer, 1024, 0);
++    if (n > 0) {
++      buffer[n] = '\0';
++      logger.info("Raw UDP received: %s", buffer);
++      int new_a3 = 0, new_ttt = 0;
++      if (sscanf(buffer, "%d,%d", &new_a3, &new_ttt) == 2) {
++        logger.info("UDP received dynamic O-RAN A3_offset=%d, TTT=%d", new_a3, new_ttt);
++        task_sched.defer_task([this, new_a3, new_ttt]() {
++            logger.info("[RL-AGENT] HYS and TTT updated! A3=%d, TTT=%d", new_a3, new_ttt);
++            bool changed = false;
++            
++            // Update global cfg
++            for (auto& cell : cfg.cell_list) {
++                for (auto& report : cell.meas_cfg.meas_reports) {
++                    if (report.trigger_type.type() == asn1::rrc::report_cfg_eutra_s::trigger_type_c_::types::event) {
++                        if (report.trigger_type.event().event_id.type() == asn1::rrc::report_cfg_eutra_s::trigger_type_c_::event_s_::event_id_c_::types::event_a3) {
++                            report.trigger_type.event().event_id.event_a3().a3_offset = new_a3;
++                            report.trigger_type.event().time_to_trigger = (asn1::rrc::time_to_trigger_opts::options)new_ttt;
++                            changed = true;
++                        }
++                    }
++                }
++            }
++
++            if (changed) {
++                for (auto& it : users) {
++                    if (it.second->get_state() == srsenb::RRC_STATE_REGISTERED) {
++                        it.second->send_connection_reconf(nullptr, false, srsran::const_byte_span());
++                    }
++                }
++            }
++        });
++      }
++    }
++  }
++  close(sockfd);
++}
++
+ } // namespace srsenb
