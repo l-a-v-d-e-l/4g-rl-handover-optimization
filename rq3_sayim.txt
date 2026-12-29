@@ -1,0 +1,18 @@
+Eser: 78; satır: 103
+En yüksek kanıt düzeyi: {'D3': 13, 'D1': 13, 'D0': 30, 'KD': 22}
+D3 tümü: n=13 {'karisik': 4, 'kazanc': 4, 'fark_yok': 2, 'zarar': 1, 'odunlesim': 2}
+D3 hücre ekseni (kalibrasyon) hariç: n=11 {'karisik': 4, 'kazanc': 2, 'fark_yok': 2, 'zarar': 1, 'odunlesim': 2}
+D3 hücre + bilgi asimetrisi hariç: n=7 {'karisik': 1, 'kazanc': 2, 'fark_yok': 2, 'zarar': 1, 'odunlesim': 1}
+D3 + D2, koşula göre (eser sayısı):
+  hiz_karisik: {'karisik': 2, 'odunlesim': 3, 'kazanc': 1}; koşulu tarayan: 3
+  hiz_tek: {'karisik': 2, 'kazanc': 1}; koşulu tarayan: 2
+  sonumleme: {'zarar': 1}; koşulu tarayan: 1
+  yerlesim: {'kazanc': 1}; koşulu tarayan: 0
+  yuk: {'kazanc': 2, 'fark_yok': 2}; koşulu tarayan: 1
+D0: {'odunlesim': 3, 'kazanc': 26, 'karisik': 3}
+D3 belirsizlik: {'alsuhli2021mobility': 'GA', 'simsek2015mobility': 'GA', 'khan2026reinforcement': 'GA+test'}
+TTT tablosu: 44 eser; işlev: {'kosula_bagli': 2, 'suzuyor': 7, 'yalniz_geciktiriyor': 3, 'test_edilmemis': 32}
+  hizli_sonumleme: {'kosula_bagli': 1, 'suzuyor': 3, 'yalniz_geciktiriyor': 2, 'test_edilmemis': 8}
+  ikisi: {'test_edilmemis': 3, 'suzuyor': 1}
+  belirsiz: {'test_edilmemis': 15, 'suzuyor': 3}
+  yok: {'test_edilmemis': 5, 'yalniz_geciktiriyor': 1, 'kosula_bagli': 1}

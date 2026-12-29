@@ -1,0 +1,27 @@
+% Kaynakça link kontrol listesi (2026-11-20). Kaynak: ../kaynaklar.bib (yalnız okunur).
+% Derleme: latexmk -pdf kaynakca_linkleri.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage[style=ieee,sorting=nyt,doi=true,url=true,eprint=true,isbn=false,backend=biber,maxnames=99]{biblatex}
+\addbibresource{../kaynaklar.bib}
+\usepackage[colorlinks=true,urlcolor=blue!70!black]{hyperref}
+% dx.doi.org biçimli url, DOI'nin tekrarı: çıkar (her eserde tek link kalsın)
+\DeclareSourcemap{\maps[datatype=bibtex]{\map[overwrite]{
+  \step[fieldsource=url,match={dx.doi.org},final]
+  \step[fieldset=url,null]}}}
+\renewbibmacro*{begentry}{\mbox{$\square$\ \texttt{\thefield{entrykey}}}\newline}
+\DeclareFieldFormat{sentencecase}{#1}
+\DeclareFieldFormat*{titlecase}{#1}
+\setlength{\bibitemsep}{1.2ex}
+\begin{document}
+\section*{Kaynakça link kontrolü (134 eser, 2026-11-20)}
+Linkler tıklanabilir: DOI (doi.org; 117 eser), yoksa arXiv ya da URL. arXiv eserlerinde arXiv numarası ve URL aynı sayfaya gider; eskandarpour2025deep ve ghoshal2025handover iki farklı link taşır, ikisi de açılmalı. Kutu: link açıldı ve künye (başlık, yazarlar, yıl, yayın yeri) sayfayla uyuşuyor.
+Dört 3GPP standardında link yok; bunlar resmî belgeden (kapak sayfası) doğrulandı.
+Sıra: ilk yazar, yıl, başlık.
+\nocite{*}
+\printbibliography[heading=none]
+\end{document}

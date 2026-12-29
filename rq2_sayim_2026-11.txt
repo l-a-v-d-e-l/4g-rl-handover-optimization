@@ -1,0 +1,376 @@
+# RQ2 birleşik sayım (çekirdek + aday)
+Komut: python3 scripts/rq2_say_birlesik.py; kaynak: rq2_kodlama.csv (54 satır), rq2_kodlama_aday.csv (94 satır).
+Aday filtresi: olcute_uyum = evet; surum 'ayni_calisma' ile başlamıyor ve 'bu satır sayılmaz' içermiyor.
+Okuma düzeyi: çekirdek = tam not; aday = tam metinden RQ2 alanları için hafif kodlama; tek kodlayıcı; ikinci kodlayıcı uyumu henüz ölçülmedi.
+
+Aday: 94 satır; ölçüte uyan 77; uymayan 17; sürüm olarak sayılmayan 4 (H920, H584, H574, H1712).
+
+| grup | çekirdek | aday (sayılan) | toplam |
+|---|---|---|---|
+| G1 | 30 | 71 | 101 |
+| G1x | 1 | 0 | 1 |
+| G2 | 6 | 0 | 6 |
+| G3 | 3 | 2 | 5 |
+| G4 | 4 | 0 | 4 |
+| G5 | 2 | 0 | 2 |
+| G6 | 5 | 0 | 5 |
+| G7 | 1 | 0 | 1 |
+| G8 | 2 | 0 | 2 |
+- aday G3: H1639 (umarbinfarooq2022data), H1653 (shodamola2020machine)
+
+## A. Bütün G1
+| ölçüt | çekirdek | aday | toplam |
+|---|---|---|---|
+| G1 sayısı | 30 | 71 | 101 |
+| aile = parametre | 15 | 58 | 73 |
+| aile = ikisi | 3 | 4 | 7 |
+| aile = dogrudan | 12 | 9 | 21 |
+| parametre ailesi (parametre + ikisi) | 18 | 62 | 80 |
+|   aile_tanim = dar | 9 | 36 | 45 |
+|   aile_tanim = genis | 9 | 26 | 35 |
+
+**sabit_baseline: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 17 | 52 | 69 |
+| yok | 6 | 14 | 20 |
+| kismen | 5 | 2 | 7 |
+| ayarli | 2 | 3 | 5 |
+
+**sabit_baseline: parametre ailesi** (çekirdek n=18, aday n=62, toplam n=80)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 10 | 45 | 55 |
+| yok | 2 | 13 | 15 |
+| kismen | 4 | 2 | 6 |
+| ayarli | 2 | 2 | 4 |
+
+**sabit_baseline: dar tanım** (çekirdek n=9, aday n=36, toplam n=45)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 5 | 28 | 33 |
+| yok | 2 | 5 | 7 |
+| ayarli | 1 | 2 | 3 |
+| kismen | 1 | 1 | 2 |
+
+**sabit_baseline: doğrudan karar ailesi** (çekirdek n=12, aday n=9, toplam n=21)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 7 | 7 | 14 |
+| yok | 4 | 1 | 5 |
+| kismen | 1 | 0 | 1 |
+| ayarli | 0 | 1 | 1 |
+
+**Ayarlı ya da kısmen ayarlı sabit (liste)**
+- [çekirdek] alsuhli2021mobility: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] kalntis2026meta: aile = dogrudan, tanım = uygulanamaz, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] alizadeh2025offline: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] benzaghta2026data: aile = ikisi, tanım = dar, sabit = ayarli; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] simsek2015mobility: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] farooq2024holistic: aile = parametre, tanım = genis, sabit = ayarli; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] temelli2025supervised: aile = parametre, tanım = dar, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [aday] H828 (diasakos2026deep): aile = parametre, tanım = dar, sabit = ayarli; sonuc_ayarliya_karsi = benzer
+- [aday] H944 (mwanje2016cognitive): aile = parametre, tanım = genis, sabit = kismen; sonuc_ayarliya_karsi = benzer
+- [aday] H1940 (parameswaran2022cognitive): aile = parametre, tanım = dar, sabit = ayarli; sonuc_ayarliya_karsi = ogrenici_iyi
+- [aday] XP100 (tiwana2010statistical): aile = parametre, tanım = dar, sabit = kismen; sonuc_ayarliya_karsi = ogrenici_iyi
+- [aday] H827 (khan2026reinforcement): aile = dogrudan, tanım = uygulanamaz, sabit = ayarli; sonuc_ayarliya_karsi = ogrenici_iyi
+
+| birleşik ölçüt | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarlı ya da kısmen ayarlı sabit: bütün G1 | 7 | 5 | 12 |
+| ayarlı ya da kısmen ayarlı sabit: parametre ailesi | 6 | 4 | 10 |
+| ayarlı ya da kısmen ayarlı sabit: dar tanım | 2 | 3 | 5 |
+| güçlü baseline (ayarlı/kısmen sabit, MSE ya da ayarlı uyarlamalı): bütün G1 | 7 | 6 | 13 |
+| güçlü baseline: parametre ailesi | 6 | 5 | 11 |
+| tohum / tekrar bilgisi var: bütün G1 | 11 | 14 | 25 |
+| tohum sayısı belli: bütün G1 | 8 | 13 | 21 |
+| tohum yok: bütün G1 | 19 | 57 | 76 |
+| tohum yok: parametre ailesi | 10 | 52 | 62 |
+| belirsizlik gösterimi var: bütün G1 | 6 | 6 | 12 |
+| belirsizlik gösterimi var: parametre ailesi | 5 | 4 | 9 |
+| güçlü baseline + sayısı belli tohum + belirsizlik: bütün G1 | 2 | 1 | 3 |
+- güçlü baseline listesi: alsuhli2021mobility, kalntis2026meta, alizadeh2025offline, benzaghta2026data, simsek2015mobility, farooq2024holistic, temelli2025supervised, H828 (diasakos2026deep), H944 (mwanje2016cognitive), H1940 (parameswaran2022cognitive), H753 (shahid2026mobility), XP100 (tiwana2010statistical), H827 (khan2026reinforcement)
+- güçlü + tohum + belirsizlik listesi: alsuhli2021mobility, alizadeh2025offline, H827 (khan2026reinforcement)
+- MSE = evet: -
+- belirsizlik gösterimi olanlar: yue2026handover [std+test], alsuhli2021mobility [GA], salvatori2026dual [bant], vilhena2024enhancing [GA], alizadeh2025offline [std], simsek2015mobility [GA], H573 (huang2022self) [std], H549 (munir2026kpi) [std], H273 (ortiz2023application) [bant], H546 (eskandarpour2025deep) [GA], H1093 (iturriarivera2021qos) [GA], H827 (khan2026reinforcement) [GA+test]
+
+**mse: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| hayir | 30 | 71 | 101 |
+
+**uyarlamali_klasik: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 23 | 36 | 59 |
+| ayarsiz | 5 | 34 | 39 |
+| ayarli | 2 | 1 | 3 |
+
+**yalniz_ogrenen_veya_oracle: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| hayir | 26 | 66 | 92 |
+| evet | 4 | 5 | 9 |
+
+**tohum (var / sayılı / yok): bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 19 | 57 | 76 |
+| sayılı | 8 | 13 | 21 |
+| var, sayısız | 3 | 1 | 4 |
+
+**tohum (ham kod): bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 19 | 57 | 76 |
+| 10 | 2 | 2 | 4 |
+| coklu-sayisiz | 3 | 1 | 4 |
+| 100 | 1 | 2 | 3 |
+| 50 | 1 | 2 | 3 |
+| 5-6 | 1 | 0 | 1 |
+| 33 | 1 | 0 | 1 |
+| 2+2 | 1 | 0 | 1 |
+| 20 | 1 | 0 | 1 |
+| 200 | 0 | 1 | 1 |
+| 1 | 0 | 1 | 1 |
+| 120 | 0 | 1 | 1 |
+| 5 | 0 | 1 | 1 |
+| 15 | 0 | 1 | 1 |
+| 30 | 0 | 1 | 1 |
+| 500 | 0 | 1 | 1 |
+
+**belirsizlik: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 24 | 65 | 89 |
+| GA | 3 | 2 | 5 |
+| std | 1 | 2 | 3 |
+| bant | 1 | 1 | 2 |
+| std+test | 1 | 0 | 1 |
+| GA+test | 0 | 1 | 1 |
+
+**basarisizlik_olcutu: bütün G1** (çekirdek n=30, aday n=71, toplam n=101)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 11 | 16 | 27 |
+| PP+HOF | 5 | 12 | 17 |
+| PP+RLF | 3 | 13 | 16 |
+| diger | 1 | 10 | 11 |
+| HOF | 3 | 5 | 8 |
+| yalniz_HO_sayisi | 2 | 4 | 6 |
+| HO_basari | 1 | 5 | 6 |
+| yalniz_PP | 0 | 5 | 5 |
+| erken+gec_HO | 2 | 0 | 2 |
+| HOF+RLF | 1 | 1 | 2 |
+| HO_basari+paket_kaybi | 1 | 0 | 1 |
+
+**basarisizlik_olcutu: parametre ailesi** (çekirdek n=18, aday n=62, toplam n=80)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 4 | 14 | 18 |
+| PP+RLF | 3 | 12 | 15 |
+| PP+HOF | 4 | 9 | 13 |
+| diger | 1 | 9 | 10 |
+| HOF | 2 | 5 | 7 |
+| HO_basari | 1 | 4 | 5 |
+| yalniz_PP | 0 | 5 | 5 |
+| yalniz_HO_sayisi | 0 | 3 | 3 |
+| erken+gec_HO | 2 | 0 | 2 |
+| HOF+RLF | 1 | 1 | 2 |
+
+**bayraklar: bütün G1** (eser sayısı)
+| bayrak | çekirdek | aday | toplam |
+|---|---|---|---|
+| bilgi_asimetrisi | 9 | 12 | 21 |
+| ic_tutarsizlik | 7 | 5 | 12 |
+| kendi_varyantina_karsi | 1 | 9 | 10 |
+| kalibrasyon | 3 | 4 | 7 |
+| offpolicy_vekil | 1 | 5 | 6 |
+| dongusel | 2 | 3 | 5 |
+| karsi_olgusal_yok | 2 | 3 | 5 |
+| tek_kosu | 1 | 4 | 5 |
+| alinti_kiyas | 1 | 2 | 3 |
+| odul_tanimsiz | 2 | 0 | 2 |
+| kotu_baslangic | 0 | 2 | 2 |
+| ayar_emegi_asimetrik | 1 | 0 | 1 |
+| birim_belirsiz | 1 | 0 | 1 |
+- kalibrasyon bayraklı: farooq2024holistic, temelli2025supervised, cai2020parameter, H2098 (adel2018optimization), H2096 (elmahdy2021novel), H828 (diasakos2026deep), XP017 (wang2022intelligent)
+
+## B. `kalibrasyon` bayraklı çalışmalar çıkarılarak
+| ölçüt | çekirdek | aday | toplam |
+|---|---|---|---|
+| G1 sayısı | 27 | 67 | 94 |
+| aile = parametre | 12 | 54 | 66 |
+| aile = ikisi | 3 | 4 | 7 |
+| aile = dogrudan | 12 | 9 | 21 |
+| parametre ailesi (parametre + ikisi) | 15 | 58 | 73 |
+|   aile_tanim = dar | 8 | 32 | 40 |
+|   aile_tanim = genis | 7 | 26 | 33 |
+
+**sabit_baseline: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 16 | 49 | 65 |
+| yok | 6 | 14 | 20 |
+| kismen | 4 | 2 | 6 |
+| ayarli | 1 | 2 | 3 |
+
+**sabit_baseline: parametre ailesi** (çekirdek n=15, aday n=58, toplam n=73)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 9 | 42 | 51 |
+| yok | 2 | 13 | 15 |
+| kismen | 3 | 2 | 5 |
+| ayarli | 1 | 1 | 2 |
+
+**sabit_baseline: dar tanım** (çekirdek n=8, aday n=32, toplam n=40)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 5 | 25 | 30 |
+| yok | 2 | 5 | 7 |
+| ayarli | 1 | 1 | 2 |
+| kismen | 0 | 1 | 1 |
+
+**sabit_baseline: doğrudan karar ailesi** (çekirdek n=12, aday n=9, toplam n=21)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarsiz | 7 | 7 | 14 |
+| yok | 4 | 1 | 5 |
+| kismen | 1 | 0 | 1 |
+| ayarli | 0 | 1 | 1 |
+
+**Ayarlı ya da kısmen ayarlı sabit (liste)**
+- [çekirdek] alsuhli2021mobility: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] kalntis2026meta: aile = dogrudan, tanım = uygulanamaz, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] alizadeh2025offline: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] benzaghta2026data: aile = ikisi, tanım = dar, sabit = ayarli; sonuç: rq2_sentez.md §2.1 metni
+- [çekirdek] simsek2015mobility: aile = parametre, tanım = genis, sabit = kismen; sonuç: rq2_sentez.md §2.1 metni
+- [aday] H944 (mwanje2016cognitive): aile = parametre, tanım = genis, sabit = kismen; sonuc_ayarliya_karsi = benzer
+- [aday] H1940 (parameswaran2022cognitive): aile = parametre, tanım = dar, sabit = ayarli; sonuc_ayarliya_karsi = ogrenici_iyi
+- [aday] XP100 (tiwana2010statistical): aile = parametre, tanım = dar, sabit = kismen; sonuc_ayarliya_karsi = ogrenici_iyi
+- [aday] H827 (khan2026reinforcement): aile = dogrudan, tanım = uygulanamaz, sabit = ayarli; sonuc_ayarliya_karsi = ogrenici_iyi
+
+| birleşik ölçüt | çekirdek | aday | toplam |
+|---|---|---|---|
+| ayarlı ya da kısmen ayarlı sabit: bütün G1 | 5 | 4 | 9 |
+| ayarlı ya da kısmen ayarlı sabit: parametre ailesi | 4 | 3 | 7 |
+| ayarlı ya da kısmen ayarlı sabit: dar tanım | 1 | 2 | 3 |
+| güçlü baseline (ayarlı/kısmen sabit, MSE ya da ayarlı uyarlamalı): bütün G1 | 5 | 5 | 10 |
+| güçlü baseline: parametre ailesi | 4 | 4 | 8 |
+| tohum / tekrar bilgisi var: bütün G1 | 11 | 14 | 25 |
+| tohum sayısı belli: bütün G1 | 8 | 13 | 21 |
+| tohum yok: bütün G1 | 16 | 53 | 69 |
+| tohum yok: parametre ailesi | 7 | 48 | 55 |
+| belirsizlik gösterimi var: bütün G1 | 6 | 6 | 12 |
+| belirsizlik gösterimi var: parametre ailesi | 5 | 4 | 9 |
+| güçlü baseline + sayısı belli tohum + belirsizlik: bütün G1 | 2 | 1 | 3 |
+- güçlü baseline listesi: alsuhli2021mobility, kalntis2026meta, alizadeh2025offline, benzaghta2026data, simsek2015mobility, H944 (mwanje2016cognitive), H1940 (parameswaran2022cognitive), H753 (shahid2026mobility), XP100 (tiwana2010statistical), H827 (khan2026reinforcement)
+- güçlü + tohum + belirsizlik listesi: alsuhli2021mobility, alizadeh2025offline, H827 (khan2026reinforcement)
+- MSE = evet: -
+- belirsizlik gösterimi olanlar: yue2026handover [std+test], alsuhli2021mobility [GA], salvatori2026dual [bant], vilhena2024enhancing [GA], alizadeh2025offline [std], simsek2015mobility [GA], H573 (huang2022self) [std], H549 (munir2026kpi) [std], H273 (ortiz2023application) [bant], H546 (eskandarpour2025deep) [GA], H1093 (iturriarivera2021qos) [GA], H827 (khan2026reinforcement) [GA+test]
+
+**mse: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| hayir | 27 | 67 | 94 |
+
+**uyarlamali_klasik: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 21 | 34 | 55 |
+| ayarsiz | 5 | 32 | 37 |
+| ayarli | 1 | 1 | 2 |
+
+**yalniz_ogrenen_veya_oracle: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| hayir | 23 | 62 | 85 |
+| evet | 4 | 5 | 9 |
+
+**tohum (var / sayılı / yok): bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 16 | 53 | 69 |
+| sayılı | 8 | 13 | 21 |
+| var, sayısız | 3 | 1 | 4 |
+
+**tohum (ham kod): bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 16 | 53 | 69 |
+| 10 | 2 | 2 | 4 |
+| coklu-sayisiz | 3 | 1 | 4 |
+| 100 | 1 | 2 | 3 |
+| 50 | 1 | 2 | 3 |
+| 5-6 | 1 | 0 | 1 |
+| 33 | 1 | 0 | 1 |
+| 2+2 | 1 | 0 | 1 |
+| 20 | 1 | 0 | 1 |
+| 200 | 0 | 1 | 1 |
+| 1 | 0 | 1 | 1 |
+| 120 | 0 | 1 | 1 |
+| 5 | 0 | 1 | 1 |
+| 15 | 0 | 1 | 1 |
+| 30 | 0 | 1 | 1 |
+| 500 | 0 | 1 | 1 |
+
+**belirsizlik: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 21 | 61 | 82 |
+| GA | 3 | 2 | 5 |
+| std | 1 | 2 | 3 |
+| bant | 1 | 1 | 2 |
+| std+test | 1 | 0 | 1 |
+| GA+test | 0 | 1 | 1 |
+
+**basarisizlik_olcutu: bütün G1** (çekirdek n=27, aday n=67, toplam n=94)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 11 | 16 | 27 |
+| PP+HOF | 5 | 12 | 17 |
+| PP+RLF | 3 | 13 | 16 |
+| diger | 1 | 10 | 11 |
+| HOF | 3 | 4 | 7 |
+| yalniz_HO_sayisi | 2 | 4 | 6 |
+| yalniz_PP | 0 | 4 | 4 |
+| HO_basari | 0 | 3 | 3 |
+| erken+gec_HO | 1 | 0 | 1 |
+| HO_basari+paket_kaybi | 1 | 0 | 1 |
+| HOF+RLF | 0 | 1 | 1 |
+
+**basarisizlik_olcutu: parametre ailesi** (çekirdek n=15, aday n=58, toplam n=73)
+| kod | çekirdek | aday | toplam |
+|---|---|---|---|
+| yok | 4 | 14 | 18 |
+| PP+RLF | 3 | 12 | 15 |
+| PP+HOF | 4 | 9 | 13 |
+| diger | 1 | 9 | 10 |
+| HOF | 2 | 4 | 6 |
+| yalniz_PP | 0 | 4 | 4 |
+| yalniz_HO_sayisi | 0 | 3 | 3 |
+| HO_basari | 0 | 2 | 2 |
+| erken+gec_HO | 1 | 0 | 1 |
+| HOF+RLF | 0 | 1 | 1 |
+
+**bayraklar: bütün G1** (eser sayısı)
+| bayrak | çekirdek | aday | toplam |
+|---|---|---|---|
+| bilgi_asimetrisi | 9 | 11 | 20 |
+| kendi_varyantina_karsi | 1 | 9 | 10 |
+| ic_tutarsizlik | 6 | 3 | 9 |
+| offpolicy_vekil | 1 | 5 | 6 |
+| karsi_olgusal_yok | 2 | 3 | 5 |
+| dongusel | 2 | 2 | 4 |
+| tek_kosu | 0 | 4 | 4 |
+| odul_tanimsiz | 2 | 0 | 2 |
+| alinti_kiyas | 1 | 1 | 2 |
+| kotu_baslangic | 0 | 2 | 2 |
+| ayar_emegi_asimetrik | 1 | 0 | 1 |
+- kalibrasyon bayraklı: -
+
+## C. Duyarlılık: H60 `kismen` sayılırsa
+- ayarlı ya da kısmen ayarlı sabit, bütün G1: çekirdek 7, aday 5 → 6, toplam 12 → 13
+- yalnız kısmen ayarlı, bütün G1: çekirdek 5, aday 2 → 3, toplam 7 → 8
+- ayarlı ya da kısmen ayarlı sabit, parametre ailesi: çekirdek 6, aday 4 → 5, toplam 10 → 11
+- yalnız kısmen ayarlı, parametre ailesi: çekirdek 4, aday 2 → 3, toplam 6 → 7

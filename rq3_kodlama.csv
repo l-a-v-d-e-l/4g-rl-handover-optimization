@@ -1,0 +1,104 @@
+bibkey,kanit,sabit_gucu,uyarlama_ekseni,parametre,kosul,kosul_degeri,kosul_tarandi,yon,buyukluk,belirsizlik,bayraklar,konum,pdf_kontrol,not
+benzaghta2026data,D3,ayarli,zaman,dogrudan,hiz_tek,3 km/h,evet,zarar,PP %32 → %35; RLF ≈%2.5 → ≈%5 (HD-BO → PPO),yok,bilgi_asimetrisi,Böl. III-G metni; Şekil 9,sekil,"Sabit = o hıza göre HD-BO ile ayarlı, hücre başına A3+TTT. PPO doğrudan hücre seçiyor"
+benzaghta2026data,D3,ayarli,zaman,dogrudan,hiz_tek,30 km/h,evet,kazanc,PP %7 → %5; RLF ≈%6.5 → ≈%5,yok,bilgi_asimetrisi,Şekil 9,sekil,
+benzaghta2026data,D3,ayarli,zaman,dogrudan,hiz_tek,60 km/h,evet,kazanc,PP %9 → ≈%1; RLF ≈%6 → ≈%4,yok,bilgi_asimetrisi,Şekil 9,sekil,
+mwanje2016cognitive,D3,kismen,hiz,diger,hiz_karisik,"3 km/h, UE başına ±%40",evet,fark_yok,HOAP farkı ≈ 0,yok,,Böl. V-E; Şekil 8b,sekil,"Parametre Hys+TTT. Sabit: duyarlılık analizinden en iyi statik ayar. Yazarlar 30 km/h için ""equivalent"" diyor; eğri sıfırın biraz üstünde bitiyor"
+mwanje2016cognitive,D3,kismen,hiz,diger,hiz_karisik,"10 km/h, UE başına ±%40",evet,fark_yok,HOAP farkı ≈ 0–0.1 (öğrenme sonrası),yok,,Böl. V-E; Şekil 8b,sekil,"Parametre Hys+TTT. Sabit: duyarlılık analizinden en iyi statik ayar. Yazarlar 30 km/h için ""equivalent"" diyor; eğri sıfırın biraz üstünde bitiyor"
+mwanje2016cognitive,D3,kismen,hiz,diger,hiz_karisik,"30 km/h, UE başına ±%40",evet,zarar,HOAP ≈0.25 → ≈0.35–0.4 (son 1000 s; küçük olan iyi),yok,,Böl. V-E; Şekil 8b,sekil,"Parametre Hys+TTT. Sabit: duyarlılık analizinden en iyi statik ayar. Yazarlar 30 km/h için ""equivalent"" diyor; eğri sıfırın biraz üstünde bitiyor"
+mwanje2016cognitive,D3,kismen,hiz,diger,hiz_karisik,"60 km/h, UE başına ±%40",evet,fark_yok,"HOAP farkı ≈ 0–0.2 (son 1000 s, dalgalı)",yok,,Böl. V-E; Şekil 8b,sekil,"Parametre Hys+TTT. Sabit: duyarlılık analizinden en iyi statik ayar. Yazarlar 30 km/h için ""equivalent"" diyor; eğri sıfırın biraz üstünde bitiyor"
+mwanje2016cognitive,D3,kismen,hiz,diger,hiz_karisik,"120 km/h, UE başına ±%40",evet,kazanc,HOAP farkı ≈ −0.05…−0.1; taban ≈1.7 (≈%3–6),yok,,Böl. V-E; Şekil 8b,sekil,"Parametre Hys+TTT. Sabit: duyarlılık analizinden en iyi statik ayar. Yazarlar 30 km/h için ""equivalent"" diyor; eğri sıfırın biraz üstünde bitiyor"
+altman2014particle,D3,ayarli,yuk,Hys,yuk,"trafik yükü zamanla değişiyor; %40 hareketli, 30 km/h",hayir,kazanc,Pareto cephesi sağa kayıyor: aynı erişimde throughput ≈ +%1–2 (≈1107→1125 kb/s),yok,tek_kosu,Böl. IV; Şekil 5,sekil,Statik ve dinamik çözüm aynı PSO ile aranmış. Kopma ve ping-pong ölçülmüyor
+munoz2013potential,D3,ayarli,zaman,A3,yuk,"yük %50, 3 km/h",evet,fark_yok,Denetleyici noktaları statik HOM eğrisinin üstünde ya da kötü tarafında,yok,kotu_baslangic,Şekil 14; Tablo III,sekil,Yük koşu içinde sabit; uyarlanacak değişim yok
+munoz2013potential,D3,ayarli,zaman,A3,yuk,"yük %65, 3 km/h",evet,fark_yok,Denetleyici noktaları statik HOM eğrisinin üstünde ya da kötü tarafında,yok,kotu_baslangic,Şekil 14; Tablo III,sekil,Yük koşu içinde sabit; uyarlanacak değişim yok
+munoz2013potential,D3,ayarli,zaman,A3,yuk,"yük %80, 3 km/h",evet,fark_yok,Denetleyici noktaları statik HOM eğrisinin üstünde ya da kötü tarafında,yok,kotu_baslangic,Şekil 14; Tablo III,sekil,Yük koşu içinde sabit; uyarlanacak değişim yok
+alsuhli2021mobility,D3,kismen,zaman,CIO,yuk,"sentetik 3 hücre, 3 m/s",hayir,fark_yok,"DDQN 16.63 Mb/s = bilinen en iyi sabit [6, −6] dB",GA,,Böl. 8.1; dipnot 16; Şekil 5,metin,Senaryo sabit; yazarlar en iyi politikanın sabit olduğunu yazıyor
+simsek2015mobility,D3,kismen,karma,CIO,hiz_tek,3 km/h,evet,fark_yok,HOF klasikle aynı,GA,bilgi_asimetrisi,Böl. 7.2; Şekil 11,metin,GA yalnız throughput için
+simsek2015mobility,D3,kismen,karma,CIO,hiz_tek,"120 km/h, TTT 40 ms",evet,kazanc,"HOF, klasiğin ≈1/3'ü (MAB), ≈1/6'sı (tatmin)",GA,bilgi_asimetrisi,Böl. 7.2; Şekil 11a,metin,"Kazanç yalnız ofset öğrenmesinden değil, hıza duyarlı çizelgeleyiciyle birlikte"
+jansen2010handover,D3,kismen,zaman,diger,yerlesim,SOCRATES gerçekçi ağ; hız belirtilmemiş,hayir,kazanc,PP ≈%10'a kadar → ≈0; HOF ≈%2 → ≈0 (≈650 s sonrası),yok,tek_kosu;butce_esitsiz,Böl. VI; Şekil 7–8,metin,"Parametre Hys+TTT, hücre başına. Sabit ağ geneli; arama yönleri önceki tam taramadan"
+kalntis2026meta,D3,kismen,zaman,dogrudan,sonumleme,"oynak SINR (10 dilimde bir, 0–30 dB)",evet,zarar,"Ortalama pişmanlık: CONTRA ≈13, sabit THO TTT=2 ≈10, TTT=8 ≈35",yok,secici_vurgu,Böl. VIII-B; Şekil 14b,sekil,Yazarlar %89.5 kazancı yalnız en iyi CHO ayarına göre veriyor; en iyi sabit THO daha düşük pişmanlıkta.
+kalntis2026meta,D3,kismen,zaman,dogrudan,sonumleme,gerçek SINR izleri,evet,zarar,CONTRA ≈47; sabit THO TTT=2 ≈34 (metin: %28.2 daha düşük),yok,secici_vurgu,Böl. VIII-B; Şekil 15b,sekil,CONTRA eğrisi T ile düşmeye devam ediyor; daha uzun koşu verilmemiş
+khan2026reinforcement,D3,ayarli,zaman,dogrudan,hiz_tek,"12 m/s, 1-B hat",hayir,kazanc,"Gecikme −%1.78, kayıp −%25; ping-pong %0.26 → 0; RLF 0.04 → 0.02/dk",GA+test,bilgi_asimetrisi,"Tablo 4, 7; Böl. 5.1–5.2",metin,18 s kilit yalnız RL şemalarında. Kural-yalnız sürüm bazı ölçütlerde RL'den iyi (Tablo 12)
+khan2026reinforcement,D3,kismen,zaman,dogrudan,hiz_karisik,görülmemiş koşullar,evet,odunlesim,"RLF 0.0453 → 0.0894/dk (kötü); gecikme, kayıp, enerji daha iyi",GA+test,bilgi_asimetrisi,Tablo 10,metin,"Sabit başka koşulda ayarlandı (kural 6): ayarlı değil, kısmen"
+diasakos2026deep,D3,ayarli,zaman,Hys,hiz_karisik,"100 UE, soyut birim",hayir,odunlesim,Başarı 0.7509 vs 0.7423; başarısızlık 124.6 vs 128.9; SINR ve adalet biraz kötü,yok,bilgi_asimetrisi;ic_tutarsizlik,Tablo IV,metin,"Yazarlar senaryoyu ""quasi-stationary"" diye niteliyor ve sabitin en iyiye yaklaştığını yazıyor"
+parameswaran2022cognitive,D3,kismen,hiz,diger,hiz_karisik,5–100 km/h karışımları,hayir,odunlesim,HFR 0.131 → 0.109; PPR 0.145 → 0.193; KPI 39.82 → 41.28,yok,ic_tutarsizlik;tek_kosu,Tablo IV,metin,Parametre Hys+TTT. Bizim yeniden hesabımızda bileşik KPI farkı kayboluyor
+tiwana2010statistical,D3,kismen,hucre,Hys,yuk,sorunlu hücre,hayir,kazanc,BCR %9.52 → %4.73; ABR +%2.79,yok,tek_kosu;kalibrasyon,Böl. V-C; Şekil 4,metin,Hücreye özel sabit ayar; zamanla uyarlama değil
+temelli2025supervised,D3,kismen,hucre,Hys,hiz_karisik,"%25 düşük, %50 orta, %25 yüksek",hayir,kazanc,Toplam sorun ≈1.97 → ≈1.29–1.32 /UE/dk (toplamlar bizim hesabımız),yok,tek_kosu;kalibrasyon,Tablo III; Şekil 5,metin,Hücre çiftine özel ayar; sabit yalnız 0/3/8 dB. Kazanç yanlış hücreye HO'dan
+benzaghta2026data,D2,ayarli,hiz,A3+TTT,hiz_karisik,"3 km/h, hücre başına",evet,odunlesim,Ortak → hıza özel: PP %36 → %32; RLF ≈%2 → ≈%2.5,yok,ic_tutarsizlik,"Şekil 3, 5",sekil,"Şekil 5 siyah çubuğun etiketi ""One-threshold"" ama değerler Şekil 3'ün hücre başına değerleri"
+benzaghta2026data,D2,ayarli,hiz,A3+TTT,hiz_karisik,"30 km/h, hücre başına",evet,zarar,PP ≈%2 → ≈%7; RLF ≈%0.4 → ≈%6.4,yok,ic_tutarsizlik,"Şekil 3, 5",sekil,"Hıza özel en iyi, ortak ayardan kötü olamaz (aynı senaryoda). Ya eniyileme yakınsamadı ya senaryolar farklı"
+benzaghta2026data,D2,ayarli,hiz,A3+TTT,hiz_karisik,"60 km/h, hücre başına",evet,odunlesim,PP %14 → %9; RLF ≈%4.5 → ≈%5.8,yok,ic_tutarsizlik,"Şekil 3, 5",sekil,Kendi ağırlıklı amaçlarında (0.9/0.1) hıza özel daha iyi
+benzaghta2026data,D2,ayarli,hiz,A3+TTT,hiz_karisik,"60 km/h, ağ geneli tek ayar",evet,odunlesim,PP ≈%48 → ≈%14; RLF ≈%8.2 → ≈%12.5,yok,ic_tutarsizlik,"Şekil 3, 5",sekil,Tek ağ ayarında hız payı büyük. 3 km/h: PP ≈43 → ≈39.5
+benzaghta2025data,D1,uygulanamaz,hiz,A3+TTT,hiz_tek,3 → 30 km/h,evet,,3 km/h ayarı 30 km/h'de ping-pong'u ≈8 kat artırıyor,yok,,Şekil 3,metin,Ortak ayarla kıyas yok; bu yüzden D2 değil
+legg2010simulation,D1,uygulanamaz,hiz,A3+TTT,hiz_tek,1–50 m/s,evet,,Aynı HOF'ta en iyi/en kötü birleşim farkı %10–20,yok,,Özet; Böl. III-D; Şekil 7,metin,"Tek bir birleşim (K=4, kısa TTT, büyük offset) çoğu hızda iyiye yakın"
+legg2010simulation,D1,uygulanamaz,yok,TTT,L3,K = 0/4/6,evet,,"K=4'te HO sıklığı TTT'ye duyarsız, K=0'da güçlü bağımlı",yok,,Böl. III-A; Şekil 5,metin,K=0 yalnız metinde
+vasudeva2017analysis,D1,uygulanamaz,yok,TTT,sonumleme,sönümlemeli / sönümlemesiz,evet,,PP 30 km/h: sönümlemeli ≈0.5 → ≈0.2 (TTT 160 → 480 ms); sönümlemesiz ≈0.03 → ≈0.02,yok,ic_tutarsizlik,"Şekil 11, 13",sekil_onceki,
+vasudeva2017analysis,D1,uygulanamaz,yok,TTT,hiz_tek,2.5–120 km/h,evet,,"Yüksek hızda uzun TTT hatayı artırıyor (120 km/h, sönümlemeli: ≈0.16–0.27 vs ≈0.29–0.41)",yok,,Şekil 12a,sekil_onceki,
+nguyen2020geometry,D1,uygulanamaz,yok,A3,sonumleme,σ 0/6/12 dB,evet,,"Sıfır hatalı aralık [−4,4] → [−3,2] → [−2,1] dB (5 km/h)",yok,,Böl. IV-D; Şekil 8,sekil_onceki,"Düzeyler arasında ortak ayar var ([−2,1]): pay ≈ 0"
+nguyen2020geometry,D1,uygulanamaz,yok,A3,hiz_tek,5/10/20 km/h,evet,,"Aralık hızla genişliyor ([−3,2] → [−5,9] dB)",yok,,Teorem 1; Böl. IV,metin,5 km/h ayarı 20 km/h'de de geçerli
+lopezperez2012mobility,D1,uygulanamaz,yok,A3+TTT,hiz_tek,3–120 km/h,evet,,3 km/h PP %0–50; 120 km/h HOF ≈%3 → >%80 (setler arası),yok,,Şekil 4,sekil_onceki,"Setler TTT, offset ve K'yı birlikte değiştiriyor"
+alraih2022effectiveness,D1,uygulanamaz,yok,A3+TTT,hiz_tek,20–200 km/h,evet,,"(0,0): RLF %4.8, PP %74.8; (8 dB, 4800 ms): PP %0, RLF %64",yok,,"Tablo 3; Şekil 8, 10",metin,Ödünleşim var; hıza göre en iyi set verilmiyor
+alhammadi2020velocity,D1,uygulanamaz,hiz,A3+TTT,hiz_tek,40–160 km/h,evet,,6 sabit sette Set2 (10 dB / 2560 ms) en düşük PP,yok,ic_tutarsizlik,Tablo 4; Şekil 3–5,metin,Önerilen yöntem en iyi sabitle kıyaslanmıyor
+gannapathy2023adaptive,D1,uygulanamaz,yok,TTT,hiz_tek,30/70/110 km/h,evet,,En düşük gecikme her hızda en uzun TTT'de (200 ms),yok,,Şekil 8–9,metin,En iyi TTT hızla değişmiyor
+munoz2013potential,D1,uygulanamaz,yok,TTT,yuk,%50/65/80 yük,evet,,"%80 yükte TTT 100 ms: CDR 0.07, 1 s: 0.12 (HOM 4 dB); %50 yükte fark yok",yok,,Böl. IV-C; Şekil 5,metin,TTT artışı fayda vermiyor (σ=0)
+munoz2013potential,D1,uygulanamaz,yok,A3,olcum_hatasi,σ 0 / 0.1 / 0.25,evet,,HOR ≈1.2 → ≈4.5; TTT gürültüde taranmamış,yok,,Şekil 13; Böl. IV-D,sekil_onceki,
+voigt2025deep,D0,ayarsiz,zaman,dogrudan,hiz_tek,3/30/50 km/h,evet,odunlesim,HOF 0/3/7 → 0; PP 0 → 1/3/0,yok,bilgi_asimetrisi,Şekil 5,yok (eski not),
+karmakar2023mobility,D0,ayarsiz,zaman,TTT,hiz_tek,50–350 km/h,evet,kazanc,Başka yöntemlere göre throughput ≈+%19 / +%68,yok,ic_tutarsizlik,Böl. 4.2,yok (eski not),
+shi2026speed,D0,ayarsiz,hiz,A3+TTT,hiz_karisik,1.8–120 km/h,hayir,kazanc,Throughput +%8.7,yok,ic_tutarsizlik,Şekil 4,yok (eski not),
+yue2026handover,D0,ayarsiz,zaman,A3+TTT,hiz_tek,1/3/6 m/s,evet,kazanc,PP 0.561 → 0.382 (6 m/s),std+test,,Tablo 9,yok (eski not),
+yajnanarayana20205g,D0,ayarsiz,zaman,dogrudan,yerlesim,pratik ortamlar,hayir,kazanc,+0.3–0.7 dB,yok,bilgi_asimetrisi,Şekil 8–9,yok (eski not),
+alsuhli2021mobility,D0,ayarsiz,yuk,CIO,yuk,gerçekçi senaryo,hayir,kazanc,Throughput +%7–13 (CIO = 0'a göre),GA,,Böl. 8.2,yok (eski not),
+lacava2024programmable,D0,ayarsiz,yuk,dogrudan,yuk,UE sayısı,evet,kazanc,Throughput ≈ +%50,yok,bilgi_asimetrisi,Şekil 7–8,yok (eski not),
+salvatori2026dual,D0,ayarsiz,yuk,CIO,yerlesim,Manchester,hayir,kazanc,Throughput ≈ +%20–30,bant,,Şekil 11,yok (eski not),
+colin2018parallel,D0,ayarsiz,karma,diger,yuk,gerçek ağ verisi (vekil),hayir,kazanc,Daha düşük pişmanlık,yok,offpolicy_vekil,Şekil 11,yok (eski not),
+asghari2021reinforcement,D0,ayarsiz,yuk,CIO,yuk,4 km/h,hayir,odunlesim,Bileşik ölçüt −%48 (QL) vs −%20 (12 dB); ana hücrede sabit daha iyi,yok,,Şekil 2–4,yok (eski not),
+vilhena2024enhancing,D0,ayarsiz,zaman,dogrudan,yuk,50/75/100 UE,evet,kazanc,PDR %86 → %87 (100 UE),GA,bilgi_asimetrisi,Şekil 3–7,yok (eski not),
+shafi2025handover,D0,ayarsiz,zaman,dogrudan,hiz_karisik,gerçek iz,hayir,kazanc,HO sayısı 99 → 66–72,yok,dongusel;karsi_olgusal_yok,Tablo II,yok (eski not),
+istiaque2025adaptive,D0,ayarsiz,zaman,A3+TTT,hiz_karisik,gerçek iz,hayir,kazanc,Gereksiz HO −%88–95,yok,dongusel;karsi_olgusal_yok,Tablo 4–6,yok (eski not),
+akdogan2026flexho,D0,ayarsiz,yuk,dogrudan,yuk,"2 gNB, 20 UE",hayir,kazanc,HO başarısı %94.5 vs %70–78,yok,bilgi_asimetrisi,Şekil 3–6,yok (eski not),
+palas2021multi,D0,ayarsiz,hiz,A3+TTT,hiz_tek,0–70 km/h,evet,kazanc,RLF −%20,yok,ic_tutarsizlik;odul_tanimsiz,Böl. 6,yok (eski not),
+nie2015enhanced,D0,ayarsiz,hiz,A3+TTT,hiz_tek,3–120 km/h,evet,kazanc,HOF ≈%10–12 → ≈%8.9 (durdurma eşiği %9),yok,,Böl. 4.2,yok (eski not),
+kim2025cooperative,D0,ayarsiz,karma,CIO,hiz_karisik,15–50 m/s,hayir,kazanc,PP −%41.9,yok,ic_tutarsizlik,Şekil 11,yok (eski not),
+cai2020parameter,D0,ayarsiz,hiz,diger,hiz_tek,60–450 km/h,evet,kazanc,HO başarısı +%5.26 (60 km/h),yok,kalibrasyon;ic_tutarsizlik,Şekil 6–7,yok (eski not),
+liu2024practice,D0,ayarsiz,yuk,dogrudan,yuk,laboratuvar + benzetim,hayir,kazanc,Throughput +%5.7,yok,bilgi_asimetrisi,Tablo II–III,yok (eski not),
+klein2013fuzzy,D0,ayarsiz,zaman,diger,hiz_karisik,120 km/h konvoy + yavaş,hayir,kazanc,Sayı verilmiyor; hıza göre TTT'ye karşı fark küçük,yok,,"Böl. IV-B, V",yok (eski not),
+joseph2020big,D0,ayarsiz,hucre,CIO,yerlesim,canlı LTE ağı,hayir,odunlesim,RLF −%40'a kadar; bazı hücrelerde geç HO / PP arttı,yok,,Şekil 4–8,yok (eski not),Önce/sonra; kontrol grubu yok
+yang2022graphho,D0,ayarsiz,hucre,CIO,yerlesim,canlı ağ + benzetim,hayir,kazanc,LUR +%9.09,yok,offpolicy_vekil,Şekil 3–5,yok (eski not),Operatör ayarı
+gures2025tuning,D0,ayarsiz,hucre,A3+TTT,hiz_tek,5/25/60 km/h,evet,kazanc,RLF −%80 / −%67,yok,,Şekil 2–4,yok (eski not),Sabit ayar başka senaryodan
+singh2025drlcq,D0,ayarsiz,zaman,CIO,hiz_tek,120 km/h'ye kadar,hayir,kazanc,MOS 3.95 vs 1.57,std,,Böl. III-C,yok (eski not),
+zhu2020research,D0,ayarsiz,hiz,Hys,hiz_tek,200–500 km/h,evet,kazanc,Yalnız eğri,yok,,Şekil 3–5,yok (eski not),
+fang2020improve,D0,ayarsiz,hucre,Hys,yerlesim,20 km/h,hayir,kazanc,QoE +%4.6–6.2,yok,,Tablo 3,yok (eski not),Sabit 0 ve 4 dB
+jhansi2025adaptive,D0,ayarsiz,hiz,diger,hiz_karisik,1–20 m/s,hayir,kazanc,PP %6.7 → %1.3,yok,ic_tutarsizlik;bilgi_asimetrisi,Tablo I,yok (eski not),
+alizadeh2025offline,KD,,,CIO,,,,,,,,"Tablo III, V",yok (eski not),"Kıyas ayarlı uyarlamalı kurala karşı (RL +%1.2 ortalama; −%1…+%7), sabite karşı değil"
+shahid2026mobility,KD,,,A3+TTT,,,,,,,,Böl. IV-D,yok (eski not),Kıyas kural tabanlı uyarlamalı yönteme karşı
+nguyen2021machine,KD,,,diger,,,,,,,,Böl. V,yok (eski not),Kıyas yalnız öğrenicilere karşı
+kumar2025advanced,KD,,,A3,,,,,,,,,yok (eski not),Kıyas uyarlamalı kurallara karşı; sayılar izlenemiyor
+kalntis2025smooth,KD,,,dogrudan,,,,,,,,,yok (eski not),Standart sabit ayar yok
+he2023reinforcement,KD,,,diger,,,,,,,,Şekil 15,yok (eski not),"Sabit ayar yok; rastgele seçime göre iyileşme 1–2 dB sönümlemede ≈%7, 3–4 dB'de ≈%16"
+dai2024intelligent,KD,,,dogrudan,,,,,,,,,yok (eski not),Yalnız öğrenicilere karşı
+busacca2026low,KD,,,dogrudan,,,,,,,,,yok (eski not),Yalnız öğreniciye karşı
+badshah2026decision,KD,,,dogrudan,,,,,,,,,yok (eski not),Yalnız oracle'a karşı
+singh2026intelligent,KD,,,diger,,,,,,,,,yok (eski not),Yalnız sezgisel aramalara karşı
+weng2026hybrid,KD,,,diger,,,,,,,,,yok (eski not),Kalibrasyon; analitik vekil; sabit referans yok
+farooq2024holistic,KD,,,A3+TTT,,,,,,,,Şekil 3,yok (eski not),Kalibrasyon: RL kaba kuvvete yaklaşıyor (tek sabit ayar üretiyor)
+farooq2022machine,KD,,,A3+TTT,,,,,,,,Tablo III,yok (eski not),"Kalibrasyon, kaba kuvvete karşı"
+umarbinfarooq2022data,KD,,,diger,,,,,,,,,yok (eski not),"Kalibrasyon (A5), kaba kuvvete karşı"
+shodamola2020machine,KD,,,CIO,,,,,,,,,yok (eski not),"Kalibrasyon (CIO), kaba kuvvete karşı"
+decarvalhorodrigues2023mobility,KD,,,A3,,,,,,,,Şekil 4–5,yok (eski not),"Kalibrasyon, tam taramaya karşı"
+deng2018mobility,KD,,,diger,,,,,,,,,yok (eski not),Gözlemsel
+ghoshal2025handover,KD,,,diger,,,,,,,,,yok (eski not),Gözlemsel
+kollias2015impact,D1,uygulanamaz,,TTT,hetnet,"makro-küçük hücre mesafesi 40–240 m, 60 km/h",evet,,"HOF'u en düşük yapan TTT mesafeye bağlı: ≥160 m'de 128 ms (≈0), yakında 512 ms",yok,,Böl. IV; Şekil 2–5,sekil,"Analitik model + simülasyon; sönümleme, L3 ve ölçüm hatası yok; sonuçlar yalnız 60 km/h"
+park2015it,D1,uygulanamaz,,A3+TTT,hiz_tek,3–120 km/h (sayısal),evet,,"250 m, 60 km/h, 2 dB: makro UE HOF %65 (480 ms) → 0 (80 ms); 85 km/h PP %3 → %7",yok,,Böl. V-C; Şekil 7,metin,"Kapalı form analiz; sönümleme ve komşu girişimi yok. Önerilen ZEUS ayrı bir HO mekanizması, parametre uyarlaması değil"
+riaz2024robust,D0,ayarsiz,hiz,A3+TTT,hiz_tek,"5, 50, 180, 220 km/h",evet,kazanc,"HOF ve PP her hızda düşük; genel HOF 0.0026 → 0.00017; RLF de düşük (5 km/h: ≈0.0165 → ≈0.0067; 50'de az farkla)",yok,ic_tutarsizlik,Şekil 10–12,sekil,A3'ün ayarı metinde bulunamadı. PP hız başına ≤0.08 iken genel 0.70: ölçek uyuşmuyor
+riaz2024robust,D0,ayarsiz,hiz,A3+TTT,hiz_tek,"20, 80, 120 km/h",evet,odunlesim,PP ve HOF düşük ama RLF ≈0.003 → ≈0.0065 (20); ≈0.0055 → ≈0.0115 (80) ve ≈0.005 → ≈0.011 (120),yok,ic_tutarsizlik,"Şekil 10a, 11a, 12a",sekil,Genel ortalama (RLF 0.0075 → 0.0069) bu kaybı gizliyor
+alraih2022robust,D0,ayarsiz,karma,A3+TTT,hiz_tek,20–160 km/h,evet,kazanc,"PP genel: klasik ≈%30 → önerilen ≈%1.9; 20 km/h ≈%36 → ≈%4, 160 km/h ≈%26 → ≈%0.5",yok,,Böl. 5.3; Şekil 8–9,sekil,Klasik yöntemin ayarı metinde bulunamadı; 10 ölçülen UE
+karabulut2020low,KD,uygulanamaz,,diger,olcum_hatasi,ME / hızlı sönümleme / L3 açık-kapalı; 3 ve 30 km/h,evet,,"RLF/UE/dk ≈0.6–1.3 (referans) → ≈1.8 (L3 100 ms); HO/UE/dk ≈4.7 → ≈90 (sönümleme, L=2) → ≈2.5 (L3 ile)",yok,,Tablo III; Şekil 5,sekil,"HO ayarı sabit (ofset 3 dB), uyarlama ya da tarama yok; koşulun etkisini doğrudan ölçtüğü için sentezde kullanılıyor"
+lee2010effects,D0,ayarsiz,hiz,TTT,hiz_karisik,"ort. 30 km/h, std 25, 0–120; makro-makro",evet,odunlesim,"TTT 256 ms sabite göre RLF %3.8 → %1.8, PP %17.1 → %17.5; 0 ms'ye göre RLF %0.7 → %1.8, PP %20.7 → %17.5",yok,,Böl. V-B; Şekil 10,sekil,Sabitler standardın en küçük / ortanca / en büyük değeri; ayarlanmamış
+lee2010effects,D0,ayarsiz,hiz,TTT,hiz_karisik,aynı dağılım; makro-piko,evet,kazanc,"TTT 256 ms sabite göre PP %2.6 → %0.6, RLF %0.1 → 0",yok,,Şekil 11,sekil,Sabit ayarlanmamış; 320 ms ve üstü ortak sabit denenmemiş
+lee2010effects,D1,uygulanamaz,,TTT,hiz_tek,"3, 15, 30, 60, 120 km/h; makro-makro",evet,,"RLF ≤ %2 şartını sağlayan en uzun TTT: 160, 128, 100, 80, 40 ms",yok,,Tablo II; Şekil 4–5,sekil,"Bizim okumamız: ortak 80 ms'de RLF ≈0.8–2.2, PP hıza özel ayardan ≤ ≈0.6 puan farklı (Şekil 4–5). Yazarlar bu kıyası yapmamış"
+barbera2012improved,D0,ayarsiz,hiz,TTT,hiz_tek,"60, 120 km/h; 4 piko/makro",evet,kazanc,RLF/UE/saat: 120 km/h ≈64 → ≈24; 60 km/h ≈20 → ≈16 (ağırlıklı MSE ile TTT ölçekleme),yok,,Böl. IV-B; Şekil 9,sekil,Sabit = 3 dB / 256 ms varsayılan. HO sayısı 120'de ≈910 → ≈950
+barbera2012improved,D0,ayarsiz,hiz,TTT,hiz_tek,"3, 30 km/h; 4 piko/makro",evet,fark_yok,RLF/UE/saat: 30 km/h ≈6 → ≈5; 3 km/h ≈0,yok,,Şekil 9,sekil,Düşük hızda MSE çoğunlukla 'normal' durumda (Şekil 5)
+luan2011handover,D0,ayarsiz,hiz,A3+TTT,hiz_tek,"200, 350 km/h; demiryolu",evet,kazanc,Düşük SINR'da HO başarısı: 350 km/h ≈0.77 → ≈0.96; 200 km/h ≈0.91 → ≈0.98,yok,ic_tutarsizlik,Böl. 4.2; Şekil 8–9,sekil,"Tek UE; sabit = 1.4 dB / 2 s (düşük hız ayarı). N_high tabloda 4, metinde 8"
+nguyen2020estimation,D1,uygulanamaz,,diger,L3,"gölgeleme 6 ve 8 dB; 5, 30, 60 km/h (ns-3)",evet,,"Ping-pong görülmeyen L3 katsayısı: 6 dB'de 2–15, 8 dB'de 8–15; aralıklar kesişiyor",yok,,Böl. III; Şekil 3,sekil,"1 dB / 256 ms sabit. 8 dB, 5 km/h: katsayı 0'da PP ≈%17.5, 4'te ≈%7. RLF verilmemiş"
+vasudeva2015impact,D1,uygulanamaz,,TTT,sonumleme,var / yok; 3–120 km/h,evet,,"HOF (makro UE, 60 km/h, 200 ms örnekleme): TTT 480 → 160 ms ile ≈0.22 → ≈0.155; sönümlemesiz ≈0. Sönümlemeyle 3 km/h'de bile ≈0.11",yok,,Böl. V; Şekil 8,sekil,Ping-pong ölçülmemiş; iki hâlde de kısa TTT daha az HOF
+vasudeva2014analysis,KD,uygulanamaz,,diger,L3,L3 örnekleme 0–200 ms; 0–120 km/h,evet,,Örnekleme 200 → 50 ms: 60 km/h'de makro UE HOF 8.74 puan / % düşüyor (birim metinde açık değil),yok,,Böl. V; Şekil 8,sekil,TTT sabit 480 ms; sönümleme yok; ayar kıyası yok
+saad2022performance,KD,uygulanamaz,karma,A3+TTT,hiz_tek,40–200 km/h,evet,,"Hıza göre ayarlayan yöntem PP ≈0.18–0.21 → ≈0.04, RLF ≈6.6–7.6 → ≈16.6",yok,ic_tutarsizlik,"Şekil 5b, 8",sekil,Dört uyarlamalı yöntem birbiriyle; sabit ayar yok. Şekil 8'in dağılım eğrisi çubukla ters
+park2016analysis,KD,uygulanamaz,,diger,olcum_hatasi,EPA / EVA / ETU; SINR,evet,,RSRP ölçüm hatası SINR'a ve gecikme yayılımına bağlı; tahminci genelde yanlı,yok,,Böl. III–IV; Şekil 1–4,metin,Handover yok; J2 (ölçüm hatası modeli) için bağlam

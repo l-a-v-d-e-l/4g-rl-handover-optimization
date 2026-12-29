@@ -1,0 +1,108 @@
+bibkey,kaynak,pp_esigi,basarisizlik_hedefi,T310,N310,Qout,Qin,ho_kesinti_suresi,yeniden_baglanma_suresi,rlf_sonrasi,l3_filtre_K,olcum_periyodu,konum
+voigt2025deep,cekirdek_G1,1000 ms (MTS),yok,1000 ms,yok,-8 dB,-6 dB,HO yürütme 40 ms (hazırlık 50 ms),200 ms (RLF recovery),"devam (bağlantısız kurtarma, sonra yeni BS)",yok,yok,Tablo I; Böl. IV-A2
+karmakar2023mobility,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+shi2026speed,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+yue2026handover,cekirdek_G1,"tanımlı (T_PPHO), değer bulunamadı",yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,Böl. 4.1.1
+yajnanarayana20205g,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+alsuhli2021mobility,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+lacava2024programmable,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,E2 raporlama 100 ms,Böl. 5
+kumar2025advanced,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+salvatori2026dual,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+colin2018parallel,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+kalntis2025smooth,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+he2023reinforcement,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+asghari2021reinforcement,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+kalntis2026meta,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+dai2024intelligent,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+vilhena2024enhancing,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+shafi2025handover,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+istiaque2025adaptive,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+alizadeh2025offline,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+akdogan2026flexho,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+busacca2026low,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,E2 raporlama 100 ms,Böl. (simülasyon kurulumu)
+badshah2026decision,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+benzaghta2026data,cekirdek_G1,1 s (Tp),yok,1 s,yok,-8 dB,yok,yok,yok,yok,yok,L3 filtreleme periyodu 200 ms,"Böl. II (Qout, T310, Tp ""as per [34]"")"
+palas2021multi,cekirdek_G1,yok,yok,1 s (zaman penceresi),yok,-8 dB (SINR eşiği),yok,yok,yok,yok,yok,yok,simülasyon parametreleri tablosu (s. 9)
+simsek2015mobility,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+jansen2010handover,cekirdek_G2,5 s (T_crit),"başlangıç hedef eşiği 5% (HOF/HO denemesi, PP/HO, düşme/kabul edilen çağrı); ±33% kayar",yok,yok,yok (Min. SINR threshold -6.5 dB; HOF koşulu tanımlı değil),yok,HO yürütme 0.25 s,yok,bitiyor (çağrı düşüyor; çağrı tabanlı),yok,SINR ortalama penceresi 0.1 s,Denk. 3-5 (s. 2); Şekil 6 (s. 4)
+nie2015enhanced,cekirdek_G2,yok,HOF oranı eşiği 9% (birim tanımı bu okumada kontrol edilmedi),yok,yok,yok,yok,yok,yok,yok,yok,yok,Tablo 2 (s. 276)
+alhammadi2020velocity,cekirdek_G2,yok,yok,yok,yok,yok,yok,HO yürütme 50 ms,yok,yok,yok,RSRP her 50 ms,Tablo (simülasyon parametreleri); Böl. 3
+gannapathy2023adaptive,cekirdek_G2,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+munoz2013potential,cekirdek_G2,yok,sayısal hedef yok; CDR bulanık sınırları 0.02/0.04/0.07 (çağrı başına; şekilden),500 ms (SINR < -6.9 dB süresi),yok,-6.9 dB (RLF SINR eşiği),yok,yok,yok,bitiyor (çağrı düşüyor; çağrı tabanlı),yok,ölçüm raporu 0.1 s,Tablo II (s. 1899); Şekil 3 (s. 1898)
+lopezperez2012mobility,cekirdek_G2,"1 s (""e.g."")",yok,1 s,yok,-8 dB,-6 dB,"HO hazırlık 50 ms, yürütme 40 ms",yok,yok,K = 4 / 1 / 0 (profillere göre); Tablo 1: a = 0.5,RSRP örneği 40 ms; L1 ve L3 200 ms,s. 72-74; Tablo 1 (s. 76)
+farooq2024holistic,cekirdek_G1,yok,yok,"yok (N310, T310, N311 RLF tanımında; değer yok)",yok,yok,yok,yok,yok,yok,yok,yok,Böl. II
+temelli2025supervised,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+kim2025cooperative,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+cai2020parameter,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+liu2024practice,cekirdek_G1,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+huang2025multi (H1154),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+adel2018optimization (H2098),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+jhansi2025adaptive (H548),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+istiaque2025reducing (H797),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+elmahdy2021novel (H2096),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+diasakos2026deep (H828),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+huang2022self (H573),aday,2 s (minimum kalma süresi),yok,yok,yok,yok (Qout bir throughput eşiği; SINR değil),yok,yok,yok,yok,yok,yok,Böl. V (Şekil 8c)
+lin2016data (H182),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+munir2026kpi (H549),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+tiwana2014self (H60),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+alraih2025ml (H626),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+mwanje2016cognitive (H944),aday,5 s (PP-Time),yok,"yok (adı geçiyor, değer yok)",yok,yok,yok,yok,yok,yok,6 (filtre katsayısı),yok,Böl. III-B (PP-Time); L3 filtre paragrafı
+marialtozano2021service (H1052),aday,"5000 ms (yazarlar ""timer T311"" diyor)",yok,200 ms (RSRP < -100 dBm),yok,RSRP -100 dBm,yok,yok,yok,yok,yok,yok,Böl. III (s. 3)
+parameswaran2022cognitive (H1940),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+liao2022knowledge (H262),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+mehrabi2023neighbor (H367),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+nguyen2021machine (H42),aday,yok,yok,500 ms (RLF algılama süresi τR),yok,-4 dB,yok,yok,yok,"devam (bölüm yok, benzetim sürekli; UE en iyi komşuya yeniden bağlanıyor, kaynak hücre too-late sayıyor)",yok,yok,Böl. II; Böl. V-A (simülasyon ayarları); Böl. III-A (RLF sonrası yeniden bağlanma)
+kim2023mobility (H751),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+wang2022intelligent (XP017),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+zhou2025adaptive (XP031),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+wu2015dynamic (H1035),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+klein2013fuzzy (H1063),aday,5 s,"KPI hedefleri CDR 1.25%, HFR 2.5%, PHR 5% (oran; birim tanımı bu okumada kontrol edilmedi)",1 s (RLF timeout),yok,yok,yok,HO hazırlık 250 ms,yok,yok,yok,KPI güncelleme 1 s (ölçüm periyodu değil),Tablo I (s. 4)
+sun2025proactive (H1072),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+sundararaju2024advanced (H1107),aday,5 s (gözlem penceresi),yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,Tablo (simülasyon parametreleri); RLF gözlem penceresi 10 s
+saha2025machine (H2411),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+mohajer2020mobility (H579),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+liu2021reinforcement (H968),aday,yok,yok,yok,yok,yok,yok,HO yürütme 10 ms (hazırlık 10 ms),yok,yok,yok,yok,simülasyon parametreleri tablosu
+hegazy2016optimization (H1061),aday,yok,yok,"yok (tanım var, değer yok)",yok,yok,yok,yok,yok,yok,yok,yok,Böl. II
+narmeen2025deep (H881),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+liu2021intelligent (H917),aday,yok,yok,yok,yok,yok,yok,HO yürütme 10 ms (hazırlık 10 ms),yok,yok,yok,yok,simülasyon parametreleri tablosu
+qin2013aq (H1094),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+kumari2019data (H1622),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+kwong2024autonomous (H1099),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+shi2026self (H418),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+saad2024artificial (H965),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+shahid2026mobility (H753),aday,yok,yok,50 ms (RSRQ < -12 dB süresi),yok,RSRQ -12 dB,yok,yok,yok,yok,yok,yok,Böl. IV-A
+liu2021autonomous (H1735),aday,yok,yok,yok,yok,yok,yok,HO hazırlık 20 ms (yürütme yok),yok,yok,yok,yok,Böl. V
+yang2022graphho (H289),aday,yok,kısıt: ping-pong oranındaki değişim < 5%,yok,yok,yok,yok,yok,yok,yok,yok,yok,Böl. III
+xu2019load (H1381),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+ortiz2023application (H273),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+alsuhli2021deep (H538),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+chang2023decentralized (H597),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+alsuhli2021optimized (H639),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+aboelwafa2022self (H684),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+elgharably2025hierarchical (H774),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+H846,aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+huang2025proactive (XP022),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+chuai2019collaborative (H1600),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+goyal2019handover (H947),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+moses2022integrated (H698),aday,1 s,yok,yok,yok,yok,yok,HO yürütme 50-70 ms (hazırlık 40-43 ms),yok,yok,yok,yok,Tablo 1
+munoz2013fuzzy (H1428),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+xu2019deep (H1709),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+abouamasha2025load (H2104),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+eskandarpour2025deep (H546),aday,5 s,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,"simülasyon parametreleri tablosu (""Return to source cell within 5 s"")"
+tiwana2010statistical (XP100),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+iturriarivera2021qos (H1093),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+khan2026reinforcement (H827),aday,yok,yok (bütün yöntemlere sabit p_HOF = 0.010 uygulanıyor),0.70 s (RLF birikim aralığı),yok,-2.2 dB (RLF eşiği; ayrı kesinti eşiği -8 dB),yok,yok,0.35 s (T_reest),devam (en yakın hücreye bağlanıyor),yok,0.04 s (baseline'lar),Böl. 3.4.4
+junejo2026sdn (H24),aday,yok,yok,"yok (tanım var, değer yok)",yok,yok,yok,yok,yok,yok,yok,yok,Böl. (değerlendirme)
+hidalgoluque2025digital (H2110),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+chien2024privacy (H236),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+yuan2026graph (H413),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+riaz2025handover (H52),aday,yok,yok,1 s,yok,yok,yok,yok,yok,yok,yok,40 ms,simülasyon parametreleri tablosu
+buhurcu2024reinforcement (H348),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+munoz2015load (H949),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+allias2026enhancing (H2410),aday,okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),okunamadı (metin katmanı yok),PDF görüntü
+majid2021efficient (H1109),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+zhao2019deep (H1300),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+lai2023intelligent (H1784),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+abdelmoaty2026enabling (XP053),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,
+zhinuk2026mobility (XP082),aday,1 s (TPP),yok,yok,3 TTI (NOUT_CONSEC; N310 diye adlandırılmamış),-6 dB (QOUT),-3 dB (QRECOVER),yok,yok,yok,yok,yok,Tablo II
+huang2022joint (XP066),aday,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,yok,görüntüden; Tablo II (s. 510) ve sonuç sayfaları

@@ -1,0 +1,45 @@
+bibkey,dalgalanma,l3,ttt_araligi,en_iyi_ttt,ttt_islevi,konum,not
+legg2010simulation,hizli_sonumleme,K 0/4/6,0–256 ms,kosula_bagli,kosula_bagli,"Böl. III-A, III-D; Şekil 4–5, 7",K=4: HO sıklığını etkilemiyor; K=0: güçlü etki. 20 m/s'de seçilen 64 ms (iç)
+vasudeva2017analysis,hizli_sonumleme,a 0/1/4; Td 50–200 ms,40–480 ms,kosula_bagli,suzuyor,Şekil 10–13,Süzme yalnız sönümleme varken belirgin
+lopezperez2012mobility,hizli_sonumleme,K 0/1/4,40–480 ms,ic,suzuyor,Şekil 4,"En iyi ödünleşim Set-3 (160 ms). TTT, offset ve K birlikte değişiyor"
+munoz2013potential,hizli_sonumleme,yok (100 ms örnek),100 ms – 1 s ve üstü,alt_kenar,yalniz_geciktiriyor,Böl. IV-C; Şekil 5–7,Ölçüm hatası σ=0. Gürültülü koşulda TTT taranmamış
+nguyen2020geometry,hizli_sonumleme,yok,160–480 ms,belirsiz,yalniz_geciktiriyor,Şekil 11b,"TTT, offset aralığını kaydırıyor; ikisi birbirinin yerine geçiyor"
+klein2013fuzzy,hizli_sonumleme,belirsiz,160 / 320 ms,belirsiz,test_edilmemis,Böl. IV,TTT'nin tek başına etkisi verilmiyor
+khan2026reinforcement,ikisi,belirsiz,80–280 ms,alt_kenar,test_edilmemis,Böl. 5.2,Seçilen 80 ms ızgaranın alt sınırı; birleşik amaç
+shi2026speed,hizli_sonumleme,yok,0–320 ms,belirsiz,test_edilmemis,Böl. IV,Seçilen TTT verilmiyor
+gannapathy2023adaptive,hizli_sonumleme,belirsiz,25–200 ms,ust_kenar,suzuyor,Şekil 8–9,Uzun TTT handover olasılığını düşürüyor (ping-pong ölçülmüyor); gecikme de en düşük
+simsek2015mobility,hizli_sonumleme,var (L1 + L3),40–480 ms,belirsiz,test_edilmemis,Şekil 11–12,TTT bir deney koşulu; en iyi değer aranmamış
+mwanje2016cognitive,hizli_sonumleme,var (L1 200 ms),Tablo III,kosula_bagli,test_edilmemis,Şekil 5; Tablo III,"En iyi (Hys, TTT) hıza bağlı deniyor; TTT'nin tek başına etkisi kodlanmadı"
+benzaghta2026data,belirsiz,var (200 ms),40–480 ms,belirsiz,test_edilmemis,Böl. III,Işın izlemeli kanal; seçilen TTT verilmiyor
+benzaghta2025data,belirsiz,var (200 ms),40–480 ms,belirsiz,test_edilmemis,Böl. IV,Yazarlar yüksek hızda kısa TTT gerektiğini yazıyor; değer yok
+alraih2022effectiveness,belirsiz,yok,0–4800 ms,kosula_bagli,suzuyor,Tablo 3,TTT 0'da PP %74.8; dalgalanmanın kaynağı yazılmamış
+alhammadi2020velocity,yok,yok,0–5120 ms,belirsiz,test_edilmemis,Tablo 4,Set2'de offset de en büyük; ayrışmıyor
+yue2026handover,yok,yok,100–3100 ms,belirsiz,test_edilmemis,Tablo 9,Sönümleme açıkça dışarıda
+jansen2010handover,yok,yok (0.1 s SINR ort.),0–5.12 s,ic,test_edilmemis,Şekil 2–3,"Seçilen 320 ms, 6 dB"
+cai2020parameter,yok,belirsiz,128/256/512 ms,kosula_bagli,test_edilmemis,Böl. IV,Friis; hıza göre tablo
+gures2025tuning,yok,yok,120–480 ms,belirsiz,test_edilmemis,Tablo I,Kanalda dalgalanma yok
+singh2026intelligent,belirsiz,belirsiz,0–4800 ms,belirsiz,test_edilmemis,Denk. 1,"Benzetim değil, formül"
+weng2026hybrid,belirsiz,belirsiz,sürekli,belirsiz,test_edilmemis,Tablo 3–6,Analitik vekil; ≈1.92 s
+farooq2022machine,belirsiz,belirsiz,64–640 ms,belirsiz,suzuyor,"Şekil 1, 4",HO başarısı TTT ile artıyor; en etkili parametre
+farooq2024holistic,belirsiz,belirsiz,64–640 ms,belirsiz,test_edilmemis,Tablo II,
+umarbinfarooq2022data,belirsiz,belirsiz,A5 TTT,belirsiz,test_edilmemis,Böl. V,A5 olayı
+karmakar2023mobility,belirsiz,belirsiz,0–5120 ms,belirsiz,test_edilmemis,Tablo 2,
+he2023reinforcement,belirsiz,belirsiz,ayrık,kosula_bagli,test_edilmemis,Böl. 3,Sönümleme arttıkça tutucu ayar gerektiği savunuluyor
+palas2021multi,belirsiz,belirsiz,hıza göre aralık,belirsiz,test_edilmemis,Tablo 2,
+nie2015enhanced,belirsiz,belirsiz,80–160 ms × ölçek,belirsiz,test_edilmemis,Tablo 2,Ping-pong ölçülmüyor
+kim2025cooperative,hizli_sonumleme,belirsiz,64–512 ms,belirsiz,test_edilmemis,Tablo 1–2,TTT kuralla veriliyor
+parameswaran2022cognitive,belirsiz,belirsiz,128–5120 ms,ic,test_edilmemis,Böl. VII-B,"Seçilen 160 ms, alt sınıra bir adım"
+nguyen2021machine,hizli_sonumleme,belirsiz,0–480 ms,belirsiz,test_edilmemis,Böl. V,
+shahid2026mobility,belirsiz,belirsiz,ΔTTT,belirsiz,test_edilmemis,Böl. III,
+jhansi2025adaptive,belirsiz,belirsiz,0–160 ms,belirsiz,test_edilmemis,Böl. IV-A,
+istiaque2025adaptive,ikisi,gerçek ölçüm,25–200 ms,belirsiz,test_edilmemis,Tablo 4–6,Karşı-olgusal yok
+ghoshal2025handover,ikisi,gerçek ölçüm,256–640 ms,belirsiz,suzuyor,Şekil 21b,"Gözlemsel, karıştırıcı var: aynı offsette 320 → 640 ms, PP ≈%24 → ≈%16"
+deng2018mobility,ikisi,gerçek ölçüm,40–1280 ms,belirsiz,test_edilmemis,Böl. 4,Gözlemsel
+kollias2015impact,yok,yok,128–512 ms,kosula_bagli,yalniz_geciktiriyor,Şekil 2–5,Uzun TTT ping-pong'u artırıyor (küçük hücrede kalış kısalıyor)
+park2015it,yok,yok,80–480 ms,kosula_bagli,kosula_bagli,Böl. V-C.4,"PP: 85 km/h'de uzun TTT ile azalıyor, ≈90 km/h üstünde artıyor"
+riaz2024robust,hizli_sonumleme,belirsiz,80–500 ms (bulanık),belirsiz,test_edilmemis,Şekil 7; Tablo 2,HOM ile birlikte değişiyor
+alraih2022robust,belirsiz,belirsiz,0–640 ms (bulanık),belirsiz,test_edilmemis,Tablo 2,HOM ile birlikte değişiyor
+lee2010effects,belirsiz,belirsiz,0–5120 ms,kosula_bagli,suzuyor,Şekil 4–7,Gölgeleme var; hızlı sönümleme ve L3 metinde yok. PP her hızda azalıyor (3 km/h'de çok az)
+barbera2012improved,olcum_hatasi,K=4,128–480 ms,belirsiz,test_edilmemis,Tablo I–III,Ölçekleme topluca denenmiş; hızlı sönümleme metinde yok
+luan2011handover,belirsiz,belirsiz,1–2 s,belirsiz,test_edilmemis,Tablo 2,Histerezisle birlikte değişiyor
+vasudeva2015impact,hizli_sonumleme,örnekleme 50–200 ms,"160, 480 ms",alt_kenar,test_edilmemis,Şekil 8–9,Yalnız HOF'a göre; ping-pong ölçülmemiş
